@@ -8,26 +8,26 @@
 <link rel="icon" href="img/mark.svg">
 <meta property="og:image" content="img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1c26);--ink:light-dark(#14324a,#eef6fb);--muted:light-dark(#4b6477,#a9c2d4);--sun:light-dark(#8fd3ff,#16384f);--yel:#ffd43b;--red:#e8412c;--grass:#4caf50;--card:light-dark(#ffffff,#162a38);--line:light-dark(#cfe7f7,#24425a)}
+:root{color-scheme:light;--bg:#ffffff;--ink:#1e3a2f;--muted:#55665d;--sun:#f2c14e;--yel:#fbe7b0;--red:#d8342b;--grass:#1e3a2f;--card:#ffffff;--line:#e9dfc4;--hay:#f2c14e;--hay2:#fbe7b0;--pine:#1e3a2f;--copper:#c8641e;--sky:#d9ecf5}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
-h1{font-size:clamp(38px,6vw,60px)}h2{font-size:clamp(30px,4.4vw,44px)}h3{font-size:23px;font-weight:400}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bagel Fat One","Atkinson Hyperlegible",sans-serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(40px,6.4vw,72px);letter-spacing:-.5px}h2{font-size:clamp(32px,4.6vw,52px);letter-spacing:-.3px}h3{font-size:24px;font-weight:400}
 .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
 section{padding:64px 0}
 a{color:var(--red)}
 img{display:block;max-width:100%}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:0;border:0;font:800 17px Nunito,sans-serif;cursor:pointer;text-decoration:none;background:var(--red);color:#fff;box-shadow:5px 5px 0 #14324a;margin:0 5px 5px 0}
-.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #14324a}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:0;border:0;font:700 17px "Atkinson Hyperlegible",sans-serif;cursor:pointer;text-decoration:none;background:var(--red);color:#fff;box-shadow:5px 5px 0 #1e3a2f;margin:0 5px 5px 0}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #1e3a2f}
 
-.btn.ghost{background:#fff;color:#14324a;box-shadow:inset 0 0 0 3px #14324a,5px 5px 0 #14324a}
+.btn.ghost{background:#fff;color:#1e3a2f;box-shadow:inset 0 0 0 3px #1e3a2f,5px 5px 0 #1e3a2f}
 .btn.sm{min-height:44px;font-size:15px;padding:0 16px}
 :focus-visible{outline:3px solid #2f6b3a;outline-offset:3px}
-input,select,textarea{font:16px Nunito,sans-serif;width:100%;padding:12px 14px;border-radius:0;border:2px solid var(--line);background:var(--card);color:var(--ink)}
-label{font-weight:800;display:block;margin-bottom:6px;font-size:15px}
+input,select,textarea{font:16px "Atkinson Hyperlegible",sans-serif;width:100%;padding:12px 14px;border-radius:0;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+label{font-weight:700;display:block;margin-bottom:6px;font-size:15px}
 .muted{color:var(--muted)}.tiny{font-size:13px;color:var(--muted)}
 .lead{color:var(--muted);max-width:62ch;font-size:18px}
 [data-view]{display:none}[data-view].on{display:block}
@@ -38,19 +38,19 @@ html{scroll-padding-top:80px}
 <body>
 
 <style>
-.top{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:2px solid var(--line)}
+.top{position:sticky;top:0;z-index:9;background:#fff;border-bottom:3px solid var(--pine)}
 .top .wrap{display:flex;align-items:center;gap:14px;min-height:70px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
-.brand b{display:block;font:400 27px/1 "Lilita One",sans-serif;letter-spacing:.3px}
-.brand small{display:block;font:800 11px/1.4 Nunito,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-top:3px}
+.brand b{display:block;font:400 28px/1 "Bagel Fat One",sans-serif}
+.brand small{display:block;font:700 13px/1.3 "Atkinson Hyperlegible",sans-serif;color:var(--copper);margin-top:2px}
 :root[data-theme=dark] .brand img{filter:brightness(0) invert(1)}
 .menu{display:flex;gap:4px;overflow-x:auto;align-items:center}
-.menu a{color:var(--ink);text-decoration:none;font-weight:800;font-size:15px;padding:10px 11px;border-radius:0;white-space:nowrap}
-.menu a:hover,.menu a.cur{background:var(--line)}
-.menu a.cta{background:var(--red);color:#fff;box-shadow:4px 4px 0 #14324a}
+.menu a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:10px 11px;border-radius:0;white-space:nowrap}
+.menu a:hover,.menu a.cur{background:var(--hay2)}
+.menu a.cta{background:var(--red);color:#fff;box-shadow:4px 4px 0 #1e3a2f}
 .lang{display:flex;background:var(--card);border:2px solid var(--line);border-radius:0;padding:3px;flex:none}
-.lang button{border:0;background:transparent;color:var(--muted);font:800 14px Nunito,sans-serif;min-width:52px;min-height:38px;border-radius:0;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--yel);color:#14324a}
+.lang button{border:0;background:transparent;color:var(--muted);font:700 14px "Atkinson Hyperlegible",sans-serif;min-width:52px;min-height:38px;border-radius:0;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--yel);color:#1e3a2f}
 @media(max-width:1180px){.menu{order:3;width:100%;padding-bottom:10px}}
 </style>
 <header class="top"><div class="wrap">
@@ -69,100 +69,143 @@ html{scroll-padding-top:80px}
 <!-- HOME -->
 <main data-view="home" class="on">
 <style>
-.hero{background:var(--sun);border-bottom:56px solid var(--grass)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-top:48px;padding-bottom:56px}
-.hero p{font-size:20px;max-width:42ch}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.photo{position:relative}
-.photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border:7px solid #fff;box-shadow:14px 14px 0 var(--yel)}
-.sticker{position:absolute;left:-14px;bottom:-18px;background:var(--yel);color:#14324a;border:3px solid #14324a;border-radius:0;padding:12px 18px;box-shadow:0 8px 20px rgba(0,0,0,.15);transform:rotate(-3deg)}
-.sticker b{font:400 30px "Lilita One",sans-serif;color:var(--red);display:block;line-height:1}
-.flags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.flags span{background:#fff;color:#14324a;border-radius:0;padding:4px 12px;font-weight:800;font-size:14px}
-:root[data-theme=dark] .flags span{background:rgba(0,0,0,.3)}
-@media (prefers-color-scheme:dark){.flags span{background:rgba(0,0,0,.3)}}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.sticker{left:12px}}
+.hx{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;background:#2a3b2c;overflow:hidden}
+.hx>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hx::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,35,25,0) 40%,rgba(20,35,25,.55))}
+.hx .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:end;padding-top:120px;padding-bottom:56px}
+.hpanel{background:var(--hay);padding:38px 40px 40px;box-shadow:12px 12px 0 var(--pine);max-width:640px}
+.hpanel p{font-size:20px;margin:0 0 26px;max-width:46ch}
+.hpanel .row{display:flex;gap:14px;flex-wrap:wrap}
+.hcard{justify-self:end;width:250px;color:var(--ink);text-decoration:none;background:#fff;padding:10px 10px 14px;box-shadow:10px 10px 0 var(--copper);transform:rotate(3deg)}
+.hcard img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.hcard b{display:block;font:400 26px/1.1 "Bagel Fat One",sans-serif;margin:10px 4px 2px}
+.hcard span{display:block;margin:0 4px;color:var(--muted);font-size:15px}
+@media(max-width:860px){.hx .wrap{grid-template-columns:minmax(0,1fr);padding-top:260px}.hcard{display:none}.hpanel{padding:28px}}
 </style>
-<div class="hero"><div class="wrap">
-  <div>
-    <h1 data-i="h1">Your rooster is safe and happy here</h1>
-    <p data-i="heroP">Happy Roost is a family of rooster rescue farms around the world. When a flock has one rooster too many, he comes to stay with us, gets settled in, and then finds a flock of his very own.</p>
-    <div class="cta"><a class="btn" href="#apply" data-i="nApply">Sign up a rooster</a><a class="btn ghost" href="#roosters" data-i="nRoosters">Meet the roosters</a></div>
-    <div class="flags" id="flags"></div>
+<div class="hx">
+  <img src="img/norway.jpg" alt="A happy flock of rescue roosters on a green hillside above a fjord" width="646" height="431">
+  <div class="wrap">
+    <div class="hpanel">
+      <h1 data-i="h1">Your rooster is safe and happy here</h1>
+      <p data-i="heroP"></p>
+      <div class="row"><a class="btn" href="#apply" data-i="nApply">Sign up a rooster</a><a class="btn ghost" href="#roosters" data-i="nRoosters">Meet the roosters</a></div>
+    </div>
+    <a class="hcard" href="#r-ex6"><img src="img/r-iceland.jpg" alt=""><b>Rúni</b><span data-i="heroCard">Fjordly Farm · waiting for a family</span></a>
   </div>
-  <div class="photo"><img src="img/hero.jpg" alt="" width="768" height="512"><div class="sticker"><b id="countHomes">318</b><span data-i="stick">roosters with new flocks</span></div></div>
-</div></div>
+</div>
 
 <style>
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
-.steps div{background:var(--card);border:3px solid #14324a;box-shadow:6px 6px 0 var(--sun);border-radius:0;padding:22px}
-.steps b{display:grid;place-items:center;width:46px;height:46px;border-radius:0;background:var(--yel);font:400 22px "Lilita One",sans-serif;margin-bottom:12px;color:#14324a}
-.steps p{margin:0;color:var(--muted)}
-@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.strip{background:var(--hay2);padding:72px 0 64px;border-bottom:3px solid var(--pine)}
+.striphead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.striphead p{margin:0;color:var(--muted);max-width:52ch}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border:3px solid var(--pine);background:#fff;font:700 22px "Atkinson Hyperlegible",sans-serif;color:var(--pine);cursor:pointer;box-shadow:4px 4px 0 var(--pine)}
+.cards{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 24px;padding-inline-start:max(20px,calc(50vw - 580px));scrollbar-width:thin}
+.tc{flex:0 0 270px;scroll-snap-align:start;background:#fff;border:3px solid var(--pine);box-shadow:8px 8px 0 var(--pine);text-decoration:none;color:var(--ink);position:relative;display:flex;flex-direction:column}
+.tc .ph{position:relative;margin:10px 10px 0;background:var(--sky)}
+.tc .ph img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.tc .st{position:absolute;left:-3px;top:14px;background:var(--hay);color:var(--pine);font-weight:700;font-size:14px;padding:4px 12px;border:3px solid var(--pine)}
+.tc .st.ad{background:#cfe8c2}
+.tc .bd{padding:14px 16px 18px}
+.tc b{display:block;font:400 30px/1 "Bagel Fat One",sans-serif;margin-bottom:6px}
+.tc .br{color:var(--copper);font-weight:700;font-size:15px}
+.tc .ln{margin:8px 0 0;font-size:15px;color:var(--muted)}
+.tc .farm{border-top:2px dashed var(--line);margin-top:auto;padding:10px 16px;font-size:14px;font-weight:700;display:flex;justify-content:space-between;gap:8px}
+.tc:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--pine)}
 </style>
-<section><div class="wrap">
+<section class="strip">
+  <div class="wrap striphead"><div><h2 data-i="stripH">Meet the roosters</h2><p data-i="stripP"></p></div><div class="arrows"><button type="button" id="prevC" aria-label="Previous">&#8592;</button><button type="button" id="nextC" aria-label="Next">&#8594;</button></div></div>
+  <div class="cards" id="homeCards"></div>
+</section>
+
+<style>
+.journey{background:var(--pine);color:#fff}
+.journey .lead{color:#cfe0d2}
+.jgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:40px;position:relative}
+.jgrid::before{content:"";position:absolute;left:4%;right:4%;top:118px;border-top:4px dashed var(--hay);z-index:0}
+.step{position:relative;z-index:1}
+.step img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:6px solid #fff}
+.step .n{display:grid;place-items:center;width:52px;height:52px;background:var(--hay);color:var(--pine);font:400 26px "Bagel Fat One",sans-serif;margin:-26px 0 14px 16px;position:relative;border:3px solid var(--pine)}
+.step h3{color:#fff}.step p{color:#cfe0d2;margin:0}
+@media(max-width:900px){.jgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.jgrid::before{display:none}}
+@media(max-width:520px){.jgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="journey"><div class="wrap">
   <h2 data-i="howH">How it works</h2>
   <p class="lead" data-i="howP"></p>
-  <div class="steps">
-    <div><b>1</b><h3 data-i="s1h"></h3><p data-i="s1"></p></div>
-    <div><b>2</b><h3 data-i="s2h"></h3><p data-i="s2"></p></div>
-    <div><b>3</b><h3 data-i="s3h"></h3><p data-i="s3"></p></div>
-    <div><b>4</b><h3 data-i="s4h"></h3><p data-i="s4"></p></div>
+  <div class="jgrid">
+    <div class="step"><img src="img/r-blue.jpg" alt=""><div class="n">1</div><h3 data-i="s1h"></h3><p data-i="s1"></p></div>
+    <div class="step"><img src="img/newfoundland.jpg" alt=""><div class="n">2</div><h3 data-i="s2h"></h3><p data-i="s2"></p></div>
+    <div class="step"><img src="img/hero.jpg" alt=""><div class="n">3</div><h3 data-i="s3h"></h3><p data-i="s3"></p></div>
+    <div class="step"><img src="img/letters.jpg" alt=""><div class="n">4</div><h3 data-i="s4h"></h3><p data-i="s4"></p></div>
   </div>
 </div></section>
 
 <style>
-.quotes{background:var(--card)}
-.qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;margin-top:26px}
-.q{margin:0;border:3px solid #14324a;padding:28px;background:var(--bg);box-shadow:8px 8px 0 var(--sun)}
-.q.kid{box-shadow:8px 8px 0 var(--yel)}
-.q blockquote{margin:0;font:400 25px/1.3 "Lilita One",sans-serif}
-.q figcaption{margin-top:14px;font-weight:800;color:var(--muted)}
+.posts{background:var(--sky)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:34px;margin-top:34px}
+.post{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);background:#fffdf6;border:3px solid var(--pine);box-shadow:8px 8px 0 var(--pine);text-decoration:none;color:var(--ink);min-height:210px}
+.post:nth-child(odd){transform:rotate(-.8deg)}.post:nth-child(even){transform:rotate(.7deg)}
+.post img{width:100%;height:100%;object-fit:cover;display:block;border-right:2px dashed var(--line)}
+.post div{padding:16px 18px;position:relative;display:flex;flex-direction:column;justify-content:flex-end}
+.post .stamp2{position:absolute;top:12px;right:12px;width:58px;height:70px;object-fit:cover;outline:3px dotted var(--copper);outline-offset:3px}
+.post b{font:400 24px/1.05 "Bagel Fat One",sans-serif;margin-bottom:6px}
+.post span{font-size:15px;color:var(--muted);border-top:2px solid var(--line);padding-top:6px}
+@media(max-width:420px){.post{grid-template-columns:minmax(0,1fr)}.post img{aspect-ratio:3/2;border-right:0}}
+</style>
+<section class="posts"><div class="wrap">
+  <h2 data-i="fiveH">Our featured rescues</h2>
+  <p class="lead" data-i="fiveP"></p>
+  <div class="pgrid" id="farmCards"></div>
+</div></section>
+
+<style>
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.ex .stack{position:relative;padding:10px 20px 30px 0}
+.ex .ltr1{background:#fffdf6;border:3px solid var(--pine);padding:26px 28px;box-shadow:8px 8px 0 var(--hay);transform:rotate(-1.5deg);font-size:19px}
+.ex .ltr2{background:var(--hay2);border:3px solid var(--pine);padding:22px 26px;box-shadow:8px 8px 0 var(--copper);margin:-14px -10px 0 60px;transform:rotate(1deg);position:relative}
+.ex .ltr2 b,.ex .ltr1 b{display:block;font-size:14px;color:var(--copper);margin-bottom:6px}
+.ex p{margin:0}
+@media(max-width:860px){.ex{grid-template-columns:minmax(0,1fr)}.ex .ltr2{margin-left:24px}}
+</style>
+<section><div class="wrap ex">
+  <div>
+    <h2 data-i="ltrH">Write your rooster a letter</h2>
+    <p class="lead" data-i="ltrP"></p>
+    <p style="margin-top:24px"><a class="btn" href="#letters" data-i="ltrBtn">Write a letter</a></p>
+  </div>
+  <div class="stack">
+    <div class="ltr1"><b data-i="exFromKid">From Emma, age 7</b><p data-i="exKid"></p></div>
+    <div class="ltr2"><b data-i="exFromFarm">Reply from Lucia at Fattoria del Sole</b><p data-i="exFarm"></p></div>
+  </div>
+</div></section>
+
+<style>
+.quotes{background:var(--hay2);border-top:3px solid var(--pine);border-bottom:3px solid var(--pine)}
+.qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;margin-top:28px}
+.q{margin:0;padding:0 0 0 26px;border-left:8px solid var(--copper)}
+.q blockquote{margin:0;font:400 27px/1.25 "Bagel Fat One",sans-serif}
+.q figcaption{margin-top:14px;font-weight:700;color:var(--muted)}
 @media(max-width:760px){.qgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="quotes"><div class="wrap">
   <h2 data-i="qH">What families say</h2>
   <div class="qgrid">
-    <figure class="q kid"><blockquote data-i="q1"></blockquote><figcaption data-i="q1b"></figcaption></figure>
+    <figure class="q"><blockquote data-i="q1"></blockquote><figcaption data-i="q1b"></figcaption></figure>
     <figure class="q"><blockquote data-i="q2"></blockquote><figcaption data-i="q2b"></figcaption></figure>
   </div>
-  <p class="tiny" style="margin-top:20px" data-i="qNote"></p>
+  <p class="tiny" style="margin-top:26px" data-i="qNote"></p>
 </div></section>
 
 <style>
-.farmrow{background:#3f9c48;color:#fff}
-:root[data-theme=dark] .farmrow{background:#1d3f24}
-@media (prefers-color-scheme:dark){.farmrow{background:#1d3f24}}:root[data-theme=light] .farmrow{background:#3f9c48}
-.farmrow .lead{color:#eaf7e8}
-.fgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:26px}
-.fcard{background:#14324a;border-radius:0;overflow:hidden;color:#fff;text-decoration:none}
-.fcard img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.fcard div{padding:12px 16px 16px}
-.fcard b{font:400 19px "Lilita One",sans-serif;display:block}
-.fcard span{font-size:14px;color:#dcefd9}
-@media(max-width:1000px){.fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:620px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cta{background:var(--copper);color:#fff;position:relative;overflow:hidden}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{margin:0;max-width:18ch}
+.cta p{margin:10px 0 0;font-size:19px;color:#ffe9d6;max-width:46ch}
+.cta .btn{background:#fff;color:var(--pine)}
+.cta img{position:absolute;right:-40px;bottom:-60px;width:320px;opacity:.12;filter:brightness(0) invert(1)}
 </style>
-<section class="farmrow"><div class="wrap">
-  <h2 data-i="fiveH">Five farms, one big flock</h2>
-  <p class="lead" data-i="fiveP"></p>
-  <div class="fgrid" id="farmCards"></div>
-</div></section>
-
-<style>
-.ltr .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
-.ltr img{aspect-ratio:3/2;object-fit:cover;width:100%;border:7px solid #fff;box-shadow:14px 14px 0 var(--sun)}
-@media(max-width:820px){.ltr .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="ltr"><div class="wrap">
-  <img src="img/letters.jpg" alt="" width="646" height="431">
-  <div>
-    <h2 data-i="ltrH">Write your rooster a letter</h2>
-    <p class="lead" data-i="ltrP"></p>
-    <a class="btn" href="#letters" data-i="ltrBtn">Write a letter</a>
-  </div>
-</div></section>
+<section class="cta"><img src="img/mark.svg" alt=""><div class="wrap"><div><h2 data-i="ctaH">Is there one rooster too many in your flock?</h2><p data-i="ctaP"></p></div><a class="btn" href="#parents" data-i="ctaBtn">How Happy Roost works for parents</a></div></section>
 </main>
 
 <main id="gate" hidden></main>
@@ -173,7 +216,7 @@ html{scroll-padding-top:80px}
 .farm{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding:28px 0;border-bottom:2px solid var(--line)}
 .farm:nth-child(even) img{order:2}
 .farm img{border-radius:0;aspect-ratio:3/2;object-fit:cover;width:100%}
-.farm .where{font-weight:800;color:var(--red)}
+.farm .where{font-weight:700;color:var(--red)}
 @media(max-width:760px){.farm{grid-template-columns:minmax(0,1fr)}.farm:nth-child(even) img{order:0}}
 </style>
 <section><div class="wrap">
@@ -186,19 +229,19 @@ html{scroll-padding-top:80px}
 <!-- ROOSTERS -->
 <main data-view="roosters">
 <style>
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;margin-top:26px}
-.rc{background:var(--card);border:3px solid #14324a;border-radius:0;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:30px;margin-top:30px}
+.rc{background:var(--card);border:3px solid #1e3a2f;border-radius:0;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s}
 .rc:hover{transform:translateY(-3px)}
 .rc img{aspect-ratio:1;object-fit:cover;width:100%}
 .rc div{padding:14px 18px 18px}
 .rc h3{margin:0}
-.chip{display:inline-block;font-size:13px;font-weight:800;border-radius:0;padding:3px 12px;background:var(--yel);color:#14324a}
+.chip{display:inline-block;font-size:13px;font-weight:700;border-radius:0;padding:3px 12px;background:var(--yel);color:#1e3a2f}
 .chip.green{background:#d9efd5;color:#1f4d27}.chip.red{background:#fbd9d3;color:#8a2216}
 </style>
 <section><div class="wrap">
   <h2 data-i="nRoosters">Meet the roosters</h2>
   <p class="lead" data-i="rP"></p>
-  <div class="grid" id="board"></div>
+  <div class="grid" id="board" style="padding-right:10px"></div>
   
 </div></section>
 </main>
@@ -209,12 +252,12 @@ html{scroll-padding-top:80px}
 .form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
 .form .full{grid-column:1/-1}
 fieldset{border:2px solid var(--line);border-radius:0;padding:24px;margin:0 0 22px;background:var(--card)}
-legend{font:400 22px "Lilita One",sans-serif;padding:0 10px}
+legend{font:400 22px "Bagel Fat One",sans-serif;padding:0 10px}
 .kidrow{display:flex;gap:10px;align-items:end;margin-bottom:10px;flex-wrap:wrap}
 .kidrow>div{flex:1 1 160px}
-.x{background:none;border:2px solid var(--line);border-radius:0;min-height:46px;min-width:46px;font:800 18px Nunito,sans-serif;color:var(--muted);cursor:pointer}
+.x{background:none;border:2px solid var(--line);border-radius:0;min-height:46px;min-width:46px;font:700 18px "Atkinson Hyperlegible",sans-serif;color:var(--muted);cursor:pointer}
 .confirm{background:var(--card);border:2px solid var(--line);border-radius:0;padding:28px}
-.ref{font:400 34px "Lilita One",sans-serif;color:var(--red);margin:0}
+.ref{font:400 34px "Bagel Fat One",sans-serif;color:var(--red);margin:0}
 @media(max-width:640px){.form{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section><div class="wrap" style="max-width:880px">
@@ -252,23 +295,23 @@ legend{font:400 22px "Lilita One",sans-serif;padding:0 10px}
 <main data-view="status">
 <style>
 .track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 26px}
-.track span{padding:12px 14px;border-radius:0;background:var(--card);border:2px solid var(--line);font-weight:800;font-size:15px;color:var(--muted)}
+.track span{padding:12px 14px;border-radius:0;background:var(--card);border:2px solid var(--line);font-weight:700;font-size:15px;color:var(--muted)}
 .track span.done{background:#d9efd5;border-color:#a8d6a0;color:#1f4d27}.track span.bad{background:#fbd9d3;border-color:#f0a99d;color:#8a2216}
-.letterhead{border-radius:0;padding:38px clamp(20px,5vw,52px);background:#fffefa;color:#14324a;max-width:720px;box-shadow:0 10px 34px rgba(60,40,0,.14)}
+.letterhead{border-radius:0;padding:38px clamp(20px,5vw,52px);background:#fffefa;color:#1e3a2f;max-width:720px;box-shadow:0 10px 34px rgba(60,40,0,.14)}
 .letterhead .lh{display:flex;gap:16px;align-items:center;border-bottom:4px solid #ffd43b;padding-bottom:16px;margin-bottom:22px;flex-wrap:wrap}
 .letterhead .lh img{width:76px;height:76px;border-radius:0;object-fit:cover}
-.letterhead .lh b{font:400 22px "Lilita One",sans-serif;display:block}
+.letterhead .lh b{font:400 22px "Bagel Fat One",sans-serif;display:block}
 .letterhead .lh small{color:#6b5d4f}
 .letterhead p{margin:0 0 14px}
-.stamp{display:inline-block;border:4px solid #2f6b3a;color:#2f6b3a;font:400 22px "Lilita One",sans-serif;padding:4px 16px;border-radius:0;transform:rotate(-5deg);margin:0 0 16px}
+.stamp{display:inline-block;border:4px solid #2f6b3a;color:#2f6b3a;font:400 22px "Bagel Fat One",sans-serif;padding:4px 16px;border-radius:0;transform:rotate(-5deg);margin:0 0 16px}
 .stamp.no{border-color:#d23a2a;color:#d23a2a}
-.sign{font:400 26px "Lilita One",sans-serif;color:#2f6b3a;margin-bottom:0!important}
+.sign{font:400 26px "Bagel Fat One",sans-serif;color:#2f6b3a;margin-bottom:0!important}
 .passes{display:grid;gap:12px;margin-top:22px;max-width:720px}
-.pass{display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--yel);color:#14324a;border-radius:0;padding:14px 18px;flex-wrap:wrap}
-.pass b{font:400 20px "Lilita One",sans-serif}
+.pass{display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--yel);color:#1e3a2f;border-radius:0;padding:14px 18px;flex-wrap:wrap}
+.pass b{font:400 20px "Bagel Fat One",sans-serif}
 </style>
 <style>
-.mine{border-top:3px solid #14324a;padding-top:26px;margin-top:30px}
+.mine{border-top:3px solid #1e3a2f;padding-top:26px;margin-top:30px}
 .kidlink{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.kidlink input{flex:1 1 260px;font-size:14px}
 </style>
 <section><div class="wrap" style="max-width:880px">
@@ -279,7 +322,7 @@ legend{font:400 22px "Lilita One",sans-serif;padding:0 10px}
 
 <!-- SIGN IN -->
 <main data-view="signin">
-<style>.signbox{max-width:520px;border:3px solid #14324a;background:var(--card);padding:28px;box-shadow:8px 8px 0 var(--sun)}.signbox form{display:grid;gap:14px;margin-top:16px}</style>
+<style>.signbox{max-width:520px;border:3px solid #1e3a2f;background:var(--card);padding:28px;box-shadow:8px 8px 0 var(--sun)}.signbox form{display:grid;gap:14px;margin-top:16px}</style>
 <section><div class="wrap">
   <div class="signbox">
     <h2 data-i="signinH">Grown-ups sign in</h2>
@@ -293,12 +336,12 @@ legend{font:400 22px "Lilita One",sans-serif;padding:0 10px}
 <!-- PROFILE / KID PAGE -->
 <main data-view="profile">
 <style>
-.kidhead{background:var(--sun);color:#14324a;border-bottom:40px solid var(--grass)}
+.kidhead{background:var(--hay);color:#1e3a2f;border-bottom:3px solid var(--pine)}
 .kidhead .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;padding-top:40px;padding-bottom:40px}
 .kidhead img{aspect-ratio:1;object-fit:cover;width:100%;max-width:440px;justify-self:center;border:7px solid #fff;box-shadow:14px 14px 0 var(--yel)}
 .pc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:14px 0 0}
-dt{opacity:.75}dd{margin:0;font-weight:800}
+dt{opacity:.75}dd{margin:0;font-weight:700}
 .news{background:var(--card);border:2px solid var(--line);border-radius:0;padding:18px 20px;margin-bottom:14px}
 .news b{display:block;font-size:14px;color:var(--muted)}
 .farmmini{border-radius:0;overflow:hidden;background:var(--card);border:2px solid var(--line)}
@@ -307,7 +350,7 @@ dt{opacity:.75}dd{margin:0;font-weight:800}
 .flock{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;margin-top:22px}
 .mate{background:var(--card);border:2px solid var(--line);border-radius:0;overflow:hidden}
 .mate img{aspect-ratio:1;object-fit:cover;width:100%}
-.mate div{padding:10px 14px 14px}.mate b{font:400 18px "Lilita One",sans-serif;display:block}.mate span{font-size:14px;color:var(--muted)}
+.mate div{padding:10px 14px 14px}.mate b{font:400 18px "Bagel Fat One",sans-serif;display:block}.mate span{font-size:14px;color:var(--muted)}
 .mate.me{border-color:var(--red);box-shadow:6px 6px 0 var(--yel)}
 .flockphoto{border-radius:0;aspect-ratio:3/2;object-fit:cover;width:100%;margin-top:22px}
 @media(max-width:820px){.kidhead .wrap,.pc{grid-template-columns:minmax(0,1fr)}}
@@ -321,7 +364,7 @@ dt{opacity:.75}dd{margin:0;font-weight:800}
 .lw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
 .lw form{display:grid;gap:14px;background:var(--card);border:2px solid var(--line);border-radius:0;padding:24px;align-self:start}
 .wall{display:grid;gap:16px}
-.paper{background:#fffefa;color:#14324a;border-radius:0;padding:20px 22px;box-shadow:0 4px 14px rgba(60,40,0,.12);transform:rotate(-.8deg);position:relative}
+.paper{background:#fffefa;color:#1e3a2f;border-radius:0;padding:20px 22px;box-shadow:0 4px 14px rgba(60,40,0,.12);transform:rotate(-.8deg);position:relative}
 .paper:nth-child(even){transform:rotate(.9deg)}
 .paper::before{content:"";position:absolute;top:-10px;left:50%;width:16px;height:28px;margin-left:-8px;background:#c99a5b;border-radius:0}
 .paper p{margin:0 0 6px;white-space:pre-wrap}
@@ -329,7 +372,7 @@ dt{opacity:.75}dd{margin:0;font-weight:800}
 .reply{margin-top:14px;padding:12px 16px;background:#fff3c4;border-radius:0;white-space:pre-wrap}
 .reply b{display:block;font-size:14px;color:#6b5d4f}
 .pend textarea{min-height:170px}
-.sent{background:#d9efd5;color:#1f4d27;padding:14px 18px;border-radius:0;font-weight:800}
+.sent{background:#d9efd5;color:#1f4d27;padding:14px 18px;border-radius:0;font-weight:700}
 @media(max-width:820px){.lw{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section><div class="wrap">
@@ -355,7 +398,7 @@ dt{opacity:.75}dd{margin:0;font-weight:800}
 .note{max-width:820px}
 .note h3{margin-top:30px}
 .note ul{padding-left:22px}.note li{margin-bottom:8px}
-.callout{border:3px solid #14324a;background:var(--yel);color:#14324a;padding:20px 24px;box-shadow:8px 8px 0 var(--sun);font-weight:800;font-size:18px}
+.callout{border:3px solid #1e3a2f;background:var(--yel);color:#1e3a2f;padding:20px 24px;box-shadow:8px 8px 0 var(--sun);font-weight:700;font-size:18px}
 </style>
 <section><div class="wrap note">
   <h2 data-i="pH">A note for parents</h2>
@@ -386,14 +429,19 @@ dt{opacity:.75}dd{margin:0;font-weight:800}
 </main>
 
 <style>
-footer{background:#14324a;color:#d6ecfa;padding:40px 0;font-size:15px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer b{font:400 22px "Lilita One",sans-serif;color:#ffd43b;display:block}
-footer a{color:#d6ecfa}
+footer{background:var(--pine);color:#cfe0d2;padding:56px 0 36px;font-size:16px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:30px}
+footer b{font:400 30px "Bagel Fat One",sans-serif;color:var(--hay);display:block}
+footer h4{margin:0 0 10px;color:#fff;font-size:16px}
+footer a{color:#cfe0d2;display:block;margin-bottom:6px;text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:18px;font-size:14px}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <footer><div class="wrap">
-  <div><b>Happy Roost</b><span data-i="tagline" style="display:block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:#8fd3ff;margin-bottom:6px"></span><span data-i="ft1"></span></div>
-  <div><a href="#parents" data-i="ftParents">For parents</a> · <a href="#staff" data-i="ftOffice">Farm office</a> · <a href="#signin" id="authLink" data-i="signin">Grown-ups sign in</a></div>
+  <div><b>Happy Roost</b><span data-i="tagline" style="display:block;font-weight:700;color:#fff;margin:2px 0 10px"></span><span data-i="ft1"></span></div>
+  <div><h4 data-i="ftExplore">Explore</h4><a href="#farms" data-i="nFarms"></a><a href="#roosters" data-i="nRoosters"></a><a href="#letters" data-i="nLetters"></a></div>
+  <div><h4 data-i="ftGrown">For grown-ups</h4><a href="#parents" data-i="ftParents"></a><a href="#apply" data-i="nApply"></a><a href="#status" data-i="nStatus"></a><a href="#staff" data-i="ftOffice"></a><a href="#signin" id="authLink" data-i="signin"></a></div>
+  <div class="fine" data-i="ft2"></div>
 </div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.js"></script>
@@ -448,7 +496,10 @@ sfNone:"No sign-ups yet. New sign-ups appear here.",lettersH:"Letters waiting fo
 markRev:"Mark as reviewing",accept:"Accept",decline:"Decline",undo:"Undo decision",del:"Delete",sure:"Tap again to delete",
 homePh:"Mark as adopted, e.g. Adopted by a family with 6 hens on a farm by a lake",save:"Save",newsPh:"News for the kids, e.g. He found the sunniest spot in the meadow.",post:"Post news",
 ft1:"Rooster rescue farms in Norway, Canada, the USA, Italy and Spain",qH:"What families say",q1:"I wrote to Pepper and the farmer wrote back! He found apples under a tree and shared them with his friends. I'm glad he's happy.",q1b:"Emma, age 7",q2:"We hatched four roosters and only had room for one. Happy Roost made it so much easier to explain, and the kids love getting news about them.",q2b:"A parent in Sunnfjord",qNote:"Sample quotes. Replace them with real words from families who use Happy Roost.",
-tagline:"Family Rooster Rescues",ftParents:"For parents",signinH:"Grown-ups sign in",signinP:"Enter your email and we'll send you a sign-in link. No password needed.",sendLink:"Send sign-in link",linkSent:"Check your email and click the link to sign in.",signin:"Grown-ups sign in",signout:"Sign out",
+tagline:"Family Rooster Rescues",heroCard:"Fjordly Farm · waiting for a family",stripH:"Meet the roosters",stripP:"Every rooster at Happy Roost has a name, a personality and a flock of friends. Some are waiting for a family, and some have already found one.",
+exFromKid:"From Emma, age 7",exKid:"Dear Pepper, do you like your new farm? I miss you every morning when I feed the hens. Do you have friends? Love, Emma",
+exFromFarm:"Reply from Lucia at Fattoria del Sole",exFarm:"Dear Emma, I read your letter to Pepper at the evening feed and he gave a big proud crow! He has lots of friends here, and his best friend Bruno shares the apples with him. He's happy and healthy, and he knows you still care about him.",
+ctaH:"Is there one rooster too many in your flock?",ctaP:"Read how Happy Roost works, then sign up your rooster in a few minutes.",ctaBtn:"How it works for parents",ftExplore:"Explore",ftGrown:"For grown-ups",ftParents:"For parents",signinH:"Grown-ups sign in",signinP:"Enter your email and we'll send you a sign-in link. No password needed.",sendLink:"Send sign-in link",linkSent:"Check your email and click the link to sign in.",signin:"Grown-ups sign in",signout:"Sign out",
 needSignin:"Please sign in first. Only grown-ups can sign up roosters and use the Farm office.",goSignin:"Sign in",myNone:"You haven't signed up any roosters yet.",kidLinkH:"Private rooster pages for the children",kidLinkP:"Open a link on your child's device, or save it as a bookmark for them. Anyone with the link can see that page, so only share it with your family.",copy:"Copy",copied:"Copied!",
 letterNeed:"To write to your rooster, open your own rooster page. A grown-up can find the link under My roosters.",letterNone:"Once a rooster has been accepted, you can write to him here.",err:"Something went wrong. Please try again.",saving:"Saving…",apRead:"Please read the note for parents first.",
 pH:"A note for parents",
@@ -519,7 +570,10 @@ sfNone:"Ingen påmeldinger ennå. Nye påmeldinger dukker opp her.",lettersH:"Br
 markRev:"Sett til vurdering",accept:"Godkjenn",decline:"Avslå",undo:"Angre avgjørelse",del:"Slett",sure:"Trykk igjen for å slette",
 homePh:"Merk som adoptert, f.eks. Adoptert av en familie med 6 høner på en gård ved et vann",save:"Lagre",newsPh:"Nyhet til barna, f.eks. Han har funnet den solrikeste plassen på enga.",post:"Legg ut nyhet",
 ft1:"Redningsgårder for haner i Norge, Canada, USA, Italia og Spania",qH:"Dette sier familiene",q1:"Jeg skrev til Pepper, og bonden skrev tilbake! Han fant epler under et tre og delte dem med vennene sine. Jeg er glad for at han har det fint.",q1b:"Emma, 7 år",q2:"Vi klekket fire haner og hadde bare plass til én. Happy Roost gjorde det så mye lettere å forklare, og barna elsker å få nyheter om dem.",q2b:"En forelder i Sunnfjord",qNote:"Eksempelsitater. Bytt dem ut med ekte ord fra familier som bruker Happy Roost.",
-tagline:"Haneredning for familier",ftParents:"For foreldre",signinH:"Logg inn for voksne",signinP:"Skriv inn e-posten din, så sender vi deg en innloggingslenke. Du trenger ikke passord.",sendLink:"Send innloggingslenke",linkSent:"Sjekk e-posten din og klikk på lenken for å logge inn.",signin:"Logg inn for voksne",signout:"Logg ut",
+tagline:"Haneredning for familier",heroCard:"Fjordly Farm · venter på en familie",stripH:"Møt hanene",stripP:"Hver hane på Happy Roost har et navn, en personlighet og en flokk med venner. Noen venter på en familie, og noen har allerede funnet en.",
+exFromKid:"Fra Emma, 7 år",exKid:"Kjære Pepper, liker du deg på den nye gården? Jeg savner deg hver morgen når jeg gir hønene mat. Har du venner? Hilsen Emma",
+exFromFarm:"Svar fra Lucia på Fattoria del Sole",exFarm:"Kjære Emma, jeg leste brevet ditt for Pepper ved kveldsfôringen, og han galte stolt og høyt! Han har mange venner her, og bestevennen hans Bruno deler eplene med ham. Han er glad og frisk, og han vet at du fortsatt bryr deg om ham.",
+ctaH:"Er det én hane for mye i flokken din?",ctaP:"Les hvordan Happy Roost fungerer, og meld på hanen din på noen få minutter.",ctaBtn:"Slik fungerer det for foreldre",ftExplore:"Utforsk",ftGrown:"For voksne",ftParents:"For foreldre",signinH:"Logg inn for voksne",signinP:"Skriv inn e-posten din, så sender vi deg en innloggingslenke. Du trenger ikke passord.",sendLink:"Send innloggingslenke",linkSent:"Sjekk e-posten din og klikk på lenken for å logge inn.",signin:"Logg inn for voksne",signout:"Logg ut",
 needSignin:"Logg inn først. Bare voksne kan melde på haner og bruke Gårdskontoret.",goSignin:"Logg inn",myNone:"Du har ikke meldt på noen haner ennå.",kidLinkH:"Private hanesider for barna",kidLinkP:"Åpne en lenke på barnets enhet, eller lagre den som bokmerke. Alle som har lenken kan se siden, så del den bare med familien.",copy:"Kopier",copied:"Kopiert!",
 letterNeed:"For å skrive til hanen din, åpne din egen haneside. En voksen finner lenken under Mine haner.",letterNone:"Når en hane er godkjent, kan du skrive til ham her.",err:"Noe gikk galt. Prøv igjen.",saving:"Lagrer …",apRead:"Les gjerne notatet for foreldre først.",
 pH:"Til foreldre",
@@ -618,8 +672,9 @@ function renderStatic(){
  hint();
  document.querySelectorAll(".kidrow label").forEach(l=>l.textContent=t("kidName"));
  document.querySelectorAll(".kidname").forEach(i=>i.placeholder=t("kidPh"));
- $("flags").innerHTML=Object.keys(FARMS).map(k=>`<span>${T[lang].countries[k]}</span>`).join("");
- $("farmCards").innerHTML=Object.keys(FARMS).map(k=>{const f=FK(k);return `<a class="fcard" href="#farms"><img src="${f.img}" alt="${f.name}" loading="lazy"><div><b>${f.name}</b><span>${f.place}</span></div></a>`}).join("");
+ const stampImg={NO:"img/r-splash.jpg",CA:"img/r-australorp.jpg",US:"img/r-legbar.jpg",IT:"img/r-marans.jpg",ES:"img/r-cemani.jpg"};
+ $("farmCards").innerHTML=Object.keys(FARMS).map(k=>{const f=FK(k);return `<a class="post" href="#farms"><img src="${f.img}" alt="${f.name}" loading="lazy"><div><img class="stamp2" src="${stampImg[k]}" alt=""><b>${f.name}</b><span>${f.place}<br>${t("keeper")}: ${f.keeper}</span></div></a>`}).join("");
+ homeCards();
  $("farmList").innerHTML=Object.keys(FARMS).map(k=>{const f=FK(k);return `<div class="farm"><img src="${f.img}" alt="${f.name}, ${f.place}" loading="lazy"><div><p class="where">${f.place}</p><h3 style="font-size:30px">${f.name}</h3><p>${f.blurb}</p><p class="muted">${t("keeper")}: <b>${f.keeper}</b></p></div></div>`}).join("");
  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===lang)));
  $("authLink").textContent=session?t("signout"):t("signin");
@@ -635,7 +690,7 @@ $("authLink").addEventListener("click",async e=>{if(session&&SB){e.preventDefaul
 
 /* ---------- routing ---------- */
 const GATED=["apply","status","staff"];
-function gate(el){el.innerHTML=`<section><div class="wrap"><div class="signbox"><p style="font-weight:800">${t("needSignin")}</p><a class="btn" href="#signin">${t("goSignin")}</a></div></div></section>`}
+function gate(el){el.innerHTML=`<section><div class="wrap"><div class="signbox"><p style="font-weight:700">${t("needSignin")}</p><a class="btn" href="#signin">${t("goSignin")}</a></div></div></section>`}
 let lastRoute="";
 function show(scroll=true){
  let h=location.hash.slice(1)||"home",id=null,kid=null;
@@ -659,9 +714,9 @@ function show(scroll=true){
 addEventListener("hashchange",()=>show());
 
 /* ---------- roosters board ---------- */
-function board(){
- $("board").innerHTML=all().filter(r=>r.status==="approved").map(r=>{const f=F(r);return `<a class="rc" href="#r-${esc(r.id)}"><img src="${esc(photo(r))}" alt="${esc(r.rooster)}" loading="lazy"><div><h3>${esc(r.rooster)}</h3><p class="muted" style="margin:2px 0 10px">${esc(o(r.breed)||t("rooster"))} · ${esc(f.name)}, ${esc(f.country)}</p>${L(r.home)?`<span class="chip green">${t("adopted")}</span>`:`<span class="chip">${t("waiting")}</span>`}</div></a>`}).join("");
-}
+function tcard(r){const f=F(r),ad=!!L(r.home);return `<a class="tc" href="#r-${esc(r.id)}"><div class="ph"><img src="${esc(photo(r))}" alt="${esc(r.rooster)}" loading="lazy"><span class="st${ad?" ad":""}">${ad?t("adopted"):t("waiting")}</span></div><div class="bd"><b>${esc(r.rooster)}</b><span class="br">${esc(o(r.breed)||t("rooster"))}</span><p class="ln">${esc(o(r.temper))} · ${esc(o(r.age))}</p></div><div class="farm"><span>${esc(f.name)}</span><span>${esc(f.country)}</span></div></a>`}
+function board(){$("board").innerHTML=all().filter(r=>r.status==="approved").map(tcard).join("")}
+function homeCards(){const el=$("homeCards");if(el)el.innerHTML=SAMPLE.map(tcard).join("")}
 
 /* ---------- approval letter + my roosters ---------- */
 function letter(r){
@@ -692,8 +747,8 @@ function flockOf(r){const k=FARMS[r.country]?r.country:"NO";const others=all().f
 function pageHTML(r,ups,ls,child,form){
  const f=F(r),n=esc(r.rooster);
  return `<div class="kidhead"><div class="wrap"><div>
- ${child?`<p style="font-weight:800;margin:0 0 6px">${esc(t("hi",{k:child.name}))}</p><h1>${t("newsFrom",{n})}</h1><p style="font-size:19px">${t("kidIntro",{n,f:f.name,p:f.place,c:f.keeper})}</p>`
- :`<p style="font-weight:800;margin:0 0 6px">${f.name} · ${f.place}</p><h1>${n}</h1>`}
+ ${child?`<p style="font-weight:700;margin:0 0 6px">${esc(t("hi",{k:child.name}))}</p><h1>${t("newsFrom",{n})}</h1><p style="font-size:19px">${t("kidIntro",{n,f:f.name,p:f.place,c:f.keeper})}</p>`
+ :`<p style="font-weight:700;margin:0 0 6px">${f.name} · ${f.place}</p><h1>${n}</h1>`}
  <dl><dt>${t("dBreed")}</dt><dd>${esc(o(r.breed)||t("rooster"))}</dd><dt>${t("dTemper")}</dt><dd>${esc(o(r.temper))}</dd><dt>${t("dArr")}</dt><dd>${esc(fd(r.arrival))}</dd><dt>${t("dNow")}</dt><dd>${esc(L(r.home)||t("settling",{f:f.name}))}</dd></dl>
  </div><img src="${esc(photo(r))}" alt="${n}"></div></div>
  <section><div class="wrap"><h2>${t("flockH",{n})}</h2><p class="lead">${t("flockP",{n,f:f.name})}</p>
@@ -704,7 +759,7 @@ function pageHTML(r,ups,ls,child,form){
  ${form}
  </div><div class="farmmini"><img src="${f.img}" alt="${f.name}"><div><h3>${f.name}</h3><p style="margin:0" class="muted">${f.blurb}</p></div></div></div></section>`;
 }
-function letterFormHTML(n,from){return `<form id="pageLetter" class="lw" style="display:grid;gap:12px;margin-top:26px;background:var(--card);border:3px solid #14324a;padding:22px"><h3>${t("writeN",{n:esc(n)})}</h3><div><label for="plFrom">${t("fParent")}</label><input id="plFrom" required value="${esc(from||"")}"></div><div><label for="plMsg">${t("lMsg")}</label><textarea id="plMsg" rows="5" required placeholder="${esc(t("lMsgPh"))}"></textarea></div><button class="btn" type="submit">${t("lSend")}</button><div id="plSent" role="status"></div></form>`}
+function letterFormHTML(n,from){return `<form id="pageLetter" class="lw" style="display:grid;gap:12px;margin-top:26px;background:var(--card);border:3px solid #1e3a2f;padding:22px"><h3>${t("writeN",{n:esc(n)})}</h3><div><label for="plFrom">${t("fParent")}</label><input id="plFrom" required value="${esc(from||"")}"></div><div><label for="plMsg">${t("lMsg")}</label><textarea id="plMsg" rows="5" required placeholder="${esc(t("lMsgPh"))}"></textarea></div><button class="btn" type="submit">${t("lSend")}</button><div id="plSent" role="status"></div></form>`}
 function profile(id){
  const r=all().find(x=>x.id===id);
  if(!r||r.status!=="approved"){$("profileOut").innerHTML=`<section><div class="wrap"><h2>${t("notReadyH")}</h2><p class="lead">${t("notReadyP")}</p><a class="btn" href="#roosters">${t("nRoosters")}</a></div></section>`;return}
@@ -752,7 +807,7 @@ $("applyForm").addEventListener("submit",async e=>{
  e.preventDefault();if(!session)return;const v=id=>$(id).value.trim();
  const btn=e.target.querySelector('button[type=submit]');btn.disabled=true;
  const kids=[...document.querySelectorAll(".kidname")].map(i=>i.value.trim()).filter(Boolean);
- const row={ref:"HR-"+new Date().getFullYear()+"-"+String(1000+Math.floor(Math.random()*9000)),parent_name:v("fParent"),country:v("fCountry"),rooster:v("fName"),breed:v("fBreed")||null,age:v("fAge"),look:v("fLook"),temper:v("fTemper"),reason:v("fReason"),notes:v("fNotes")||null,photo:ph||null,submitted:iso(new Date())};
+ const row={lang,ref:"HR-"+new Date().getFullYear()+"-"+String(1000+Math.floor(Math.random()*9000)),parent_name:v("fParent"),country:v("fCountry"),rooster:v("fName"),breed:v("fBreed")||null,age:v("fAge"),look:v("fLook"),temper:v("fTemper"),reason:v("fReason"),notes:v("fNotes")||null,photo:ph||null,submitted:iso(new Date())};
  try{
   const{data,error}=await SB.from("roosters").insert(row).select().single();if(error)throw error;
   if(kids.length){const{error:ke}=await SB.from("kids").insert(kids.map(name=>({rooster_id:data.id,name})));if(ke)throw ke}
@@ -822,8 +877,10 @@ $("signinForm").addEventListener("submit",async e=>{
  if(!error)track("signin_link");
 });
 
-function count(){$("countHomes").textContent=String(312+all().filter(r=>r.status==="approved").length)}
+function count(){}
 
+$("prevC").onclick=()=>$("homeCards").scrollBy({left:-300,behavior:"smooth"});
+$("nextC").onclick=()=>$("homeCards").scrollBy({left:300,behavior:"smooth"});
 /* ---------- start ---------- */
 renderStatic();count();show(false);
 if(SB){
