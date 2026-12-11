@@ -1,6 +1,6 @@
 [build]
   publish = "."
-  command = ""
+  command = "node scripts/write-config.js"
 
 [[headers]]
   for = "/*"
