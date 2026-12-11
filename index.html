@@ -405,6 +405,18 @@ dt{opacity:.75}dd{margin:0;font-weight:700}
   <h3 data-i="pH3"></h3><ol><li data-i="pS1"></li><li data-i="pS2"></li><li data-i="pS3"></li><li data-i="pS4"></li></ol>
   <h3 data-i="pH4"></h3><p data-i="pP4"></p>
   <p style="margin-top:28px"><a class="btn" href="#apply" data-i="pBtn"></a></p>
+  <h3 id="contact" data-i="cH" style="margin-top:56px">Contact us</h3>
+  <p class="muted" data-i="cP"></p>
+  <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contactForm" style="display:grid;gap:14px;max-width:560px;margin-top:14px">
+    <input type="hidden" name="form-name" value="contact">
+    <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+    <div><label for="cName" data-i="fParent">Your name</label><input id="cName" name="name" required autocomplete="name"></div>
+    <div><label for="cEmail" data-i="fEmail">Email</label><input id="cEmail" name="email" type="email" required autocomplete="email"></div>
+    <div><label for="cTopic" data-i="cTopic">What is it about?</label><select id="cTopic" name="topic"><option value="question" data-i="cT1">A question</option><option value="feedback" data-i="cT2">Feedback</option><option value="problem" data-i="cT3">Something isn't working</option></select></div>
+    <div><label for="cMsg" data-i="cMsg">Message</label><textarea id="cMsg" name="message" rows="5" required></textarea></div>
+    <button class="btn" type="submit" data-i="cSend">Send message</button>
+    <div id="cSent" role="status"></div>
+  </form>
 </div></section>
 </main>
 
@@ -437,7 +449,7 @@ footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-
 <footer><div class="wrap">
   <div><b>Happy Roost</b><span data-i="tagline" style="display:block;font-weight:700;color:#fff;margin:2px 0 10px"></span><span data-i="ft1"></span></div>
   <div><h4 data-i="ftExplore">Explore</h4><a href="#farms" data-i="nFarms"></a><a href="#roosters" data-i="nRoosters"></a><a href="#letters" data-i="nLetters"></a></div>
-  <div><h4 data-i="ftGrown">For grown-ups</h4><a href="#parents" data-i="ftParents"></a><a href="#apply" data-i="nApply"></a><a href="#status" data-i="nStatus"></a><a href="#staff" data-i="ftOffice"></a><a href="#signin" id="authLink" data-i="signin"></a></div>
+  <div><h4 data-i="ftGrown">For grown-ups</h4><a href="#parents" data-i="ftParents"></a><a href="#parents" data-i="cH"></a><a href="#apply" data-i="nApply"></a><a href="#status" data-i="nStatus"></a><a href="#staff" data-i="ftOffice"></a><a href="#signin" id="authLink" data-i="signin"></a></div>
   <div class="fine" data-i="ft2"></div>
 </div></footer>
 
@@ -493,7 +505,7 @@ sfNone:"No sign-ups yet. New sign-ups appear here.",lettersH:"Letters waiting fo
 markRev:"Mark as reviewing",accept:"Accept",decline:"Decline",undo:"Undo decision",del:"Delete",sure:"Tap again to delete",
 homePh:"Mark as adopted, e.g. Adopted by a family with 6 hens on a farm by a lake",save:"Save",newsPh:"News for the kids, e.g. He found the sunniest spot in the meadow.",post:"Post news",
 ft1:"Rooster rescue farms in Norway, Canada, the USA, Italy and Spain",qH:"What families say",q1:"I wrote to Pepper and the farmer wrote back! He found apples under a tree and shared them with his friends. I'm glad he's happy.",q1b:"Emma, age 7",q2:"We hatched four roosters and only had room for one. Happy Roost made it so much easier to explain, and the kids love getting news about them.",q2b:"A parent in Sunnfjord",qNote:"Sample quote. Replace it with real words from families who use Happy Roost.",
-tagline:"Family Rooster Rescues",guestP:"Just looking? Try the whole site with our shared guest account. Everything you add can be seen by other guests, so use made-up names.",guestBtn:"Try it as a guest",guestBar:"You're using the shared guest account. Other guests can see what you add, so please use made-up names.",heroCard:"Fjordly Farm · waiting for a family",stripH:"Meet the roosters",stripP:"Every rooster at Happy Roost has a name, a personality and a flock of friends. Some are waiting for a family, and some have already found one.",
+tagline:"Family Rooster Rescues",cH:"Contact us",cP:"Questions about how Happy Roost works, ideas, or something not working? Send us a message and we'll get back to you by email.",cTopic:"What is it about?",cT1:"A question",cT2:"Feedback",cT3:"Something isn't working",cMsg:"Message",cSend:"Send message",cOk:"Thanks, your message has been sent. We'll reply by email.",guestP:"Just looking? Try the whole site with our shared guest account. Everything you add can be seen by other guests, so use made-up names.",guestBtn:"Try it as a guest",guestBar:"You're using the shared guest account. Other guests can see what you add, so please use made-up names.",heroCard:"Fjordly Farm · waiting for a family",stripH:"Meet the roosters",stripP:"Every rooster at Happy Roost has a name, a personality and a flock of friends. Some are waiting for a family, and some have already found one.",
 exFromKid:"From Emma, age 7",exKid:"Dear Pepper, do you like your new farm? I miss you every morning when I feed the hens. Do you have friends? Love, Emma",
 exFromFarm:"Reply from Lucia at Fattoria del Sole",exFarm:"Dear Emma, I read your letter to Pepper at the evening feed and he gave a big proud crow! He has lots of friends here, and his best friend Bruno shares the apples with him. He's happy and healthy, and he knows you still care about him.",
 ctaH:"Is there one rooster too many in your flock?",ctaP:"Read how Happy Roost works, then sign up your rooster in a few minutes.",ctaBtn:"How it works for parents",ftExplore:"Explore",ftGrown:"For grown-ups",ftParents:"For parents",signinH:"Grown-ups sign in",signinP:"Enter your email and we'll send you a sign-in link. No password needed.",sendLink:"Send sign-in link",linkSent:"Check your email and click the link to sign in.",signin:"Grown-ups sign in",signout:"Sign out",
@@ -567,7 +579,7 @@ sfNone:"Ingen påmeldinger ennå. Nye påmeldinger dukker opp her.",lettersH:"Br
 markRev:"Sett til vurdering",accept:"Godkjenn",decline:"Avslå",undo:"Angre avgjørelse",del:"Slett",sure:"Trykk igjen for å slette",
 homePh:"Merk som adoptert, f.eks. Adoptert av en familie med 6 høner på en gård ved et vann",save:"Lagre",newsPh:"Nyhet til barna, f.eks. Han har funnet den solrikeste plassen på enga.",post:"Legg ut nyhet",
 ft1:"Redningsgårder for haner i Norge, Canada, USA, Italia og Spania",qH:"Dette sier familiene",q1:"Jeg skrev til Pepper, og bonden skrev tilbake! Han fant epler under et tre og delte dem med vennene sine. Jeg er glad for at han har det fint.",q1b:"Emma, 7 år",q2:"Vi klekket fire haner og hadde bare plass til én. Happy Roost gjorde det så mye lettere å forklare, og barna elsker å få nyheter om dem.",q2b:"En forelder i Sunnfjord",qNote:"Eksempelsitat. Bytt det ut med ekte ord fra familier som bruker Happy Roost.",
-tagline:"Haneredning for familier",guestP:"Vil du bare se? Prøv hele siden med den delte gjestekontoen vår. Andre gjester kan se alt du legger inn, så bruk oppdiktede navn.",guestBtn:"Prøv som gjest",guestBar:"Du bruker den delte gjestekontoen. Andre gjester kan se det du legger inn, så bruk oppdiktede navn.",heroCard:"Fjordly Farm · venter på en familie",stripH:"Møt hanene",stripP:"Hver hane på Happy Roost har et navn, en personlighet og en flokk med venner. Noen venter på en familie, og noen har allerede funnet en.",
+tagline:"Haneredning for familier",cH:"Kontakt oss",cP:"Spørsmål om hvordan Happy Roost fungerer, ideer, eller noe som ikke virker? Send oss en melding, så svarer vi på e-post.",cTopic:"Hva gjelder det?",cT1:"Et spørsmål",cT2:"Tilbakemelding",cT3:"Noe virker ikke",cMsg:"Melding",cSend:"Send melding",cOk:"Takk, meldingen din er sendt. Vi svarer på e-post.",guestP:"Vil du bare se? Prøv hele siden med den delte gjestekontoen vår. Andre gjester kan se alt du legger inn, så bruk oppdiktede navn.",guestBtn:"Prøv som gjest",guestBar:"Du bruker den delte gjestekontoen. Andre gjester kan se det du legger inn, så bruk oppdiktede navn.",heroCard:"Fjordly Farm · venter på en familie",stripH:"Møt hanene",stripP:"Hver hane på Happy Roost har et navn, en personlighet og en flokk med venner. Noen venter på en familie, og noen har allerede funnet en.",
 exFromKid:"Fra Emma, 7 år",exKid:"Kjære Pepper, liker du deg på den nye gården? Jeg savner deg hver morgen når jeg gir hønene mat. Har du venner? Hilsen Emma",
 exFromFarm:"Svar fra Lucia på Fattoria del Sole",exFarm:"Kjære Emma, jeg leste brevet ditt for Pepper ved kveldsfôringen, og han galte stolt og høyt! Han har mange venner her, og bestevennen hans Bruno deler eplene med ham. Han er glad og frisk, og han vet at du fortsatt bryr deg om ham.",
 ctaH:"Er det én hane for mye i flokken din?",ctaP:"Les hvordan Happy Roost fungerer, og meld på hanen din på noen få minutter.",ctaBtn:"Slik fungerer det for foreldre",ftExplore:"Utforsk",ftGrown:"For voksne",ftParents:"For foreldre",signinH:"Logg inn for voksne",signinP:"Skriv inn e-posten din, så sender vi deg en innloggingslenke. Du trenger ikke passord.",sendLink:"Send innloggingslenke",linkSent:"Sjekk e-posten din og klikk på lenken for å logge inn.",signin:"Logg inn for voksne",signout:"Logg ut",
@@ -885,6 +897,12 @@ function count(){}
 
 $("prevC").onclick=()=>$("homeCards").scrollBy({left:-300,behavior:"smooth"});
 $("nextC").onclick=()=>$("homeCards").scrollBy({left:300,behavior:"smooth"});
+$("contactForm").addEventListener("submit",async e=>{
+ e.preventDefault();const f=e.target,b=f.querySelector("button");b.disabled=true;
+ try{const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()});
+  if(!r.ok)throw new Error(r.status);f.reset();$("cSent").innerHTML=`<p class="sent">${esc(t("cOk"))}</p>`;track("contact_sent")}
+ catch(err){$("cSent").innerHTML=`<p class="sent" style="background:#fbd9d3;color:#8a2216">${esc(t("err"))}</p>`}
+ finally{b.disabled=false}});
 /* ---------- start ---------- */
 renderStatic();count();show(false);
 if(SB){
