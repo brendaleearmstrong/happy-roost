@@ -1,5 +1,5 @@
-// Public Supabase settings (safe to publish: access is protected by row-level security).
+// Public Supabase settings. Safe to publish: every table is protected by row-level security.
 window.HAPPY_ROOST = {
-  supabaseUrl: "",
-  supabaseAnonKey: ""
+  supabaseUrl: "https://kpmcqmajswpkglgfjjyt.supabase.co",
+  supabaseAnonKey: "sb_publishable_6mpOuuD3MzIiIMOkfrgAyw_X7qC1j1p"
 };
