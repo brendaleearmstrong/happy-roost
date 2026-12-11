@@ -177,7 +177,9 @@ html{scroll-padding-top:80px}
 
 <style>
 .quotes{background:#f7f4ec}
-.qgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;margin-top:28px;max-width:820px}
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px;margin-top:32px}
+.q.kid{border-left-color:var(--hay)}
+@media(max-width:760px){.qgrid{grid-template-columns:minmax(0,1fr)}}
 .q{margin:0;padding:0 0 0 24px;border-left:3px solid var(--copper)}
 .q blockquote{margin:0;font:700 24px/1.35 "Plus Jakarta Sans",sans-serif}
 .q figcaption{margin-top:14px;font-weight:700;color:var(--muted)}
@@ -186,9 +188,11 @@ html{scroll-padding-top:80px}
 <section class="quotes"><div class="wrap">
   <h2 data-i="qH">What families say</h2>
   <div class="qgrid">
+    <figure class="q kid"><blockquote data-i="qk1"></blockquote><figcaption data-i="qk1b"></figcaption></figure>
     <figure class="q"><blockquote data-i="q2"></blockquote><figcaption data-i="q2b"></figcaption></figure>
+    <figure class="q kid"><blockquote data-i="qk2"></blockquote><figcaption data-i="qk2b"></figcaption></figure>
+    <figure class="q"><blockquote data-i="qp2"></blockquote><figcaption data-i="qp2b"></figcaption></figure>
   </div>
-  <p class="tiny" style="margin-top:26px" data-i="qNote"></p>
 </div></section>
 
 <style>
@@ -471,8 +475,8 @@ s4h:"Waiting for a family",s4:"He lives happily with his rooster friends at the 
 fiveH:"Our featured rescues",fiveP:"Every rooster goes to the rescue in his own country, so he never has to travel far. There he lives in a happy all-rooster flock while he waits to be adopted.",
 ltrH:"Write your rooster a letter",ltrP:"Children can write to their rooster any time to ask how he is and to let him know they still care. The caretaker reads every letter to him at the evening feed and writes back with an update.",ltrBtn:"Write a letter",
 farmsP:"Our featured rescue farms. Each one is run by a caretaker who looks after the roosters every day while they wait for adoption, reads out the children's letters and writes back with news.",keeper:"Caretaker",
-rP:"Roosters waiting at our rescues for a new family, and roosters who have already been adopted.",rNote:"Roosters marked \"Example\" are sample residents. Approved roosters appear here automatically.",
-example:"Example",arrived:"Arrived {d}",waiting:"Waiting for a family",adopted:"Adopted",
+rP:"Roosters waiting at our rescues for a new family, and roosters who have already been adopted.",
+arrived:"Arrived {d}",waiting:"Waiting for a family",adopted:"Adopted",
 apP:"For grown-ups. Tell us about your rooster and add the children who should get news about him. We'll review it and let you know.",
 lg1:"About you",fParent:"Your name",fEmail:"Email",fCountry:"Country",farmHint:"Your rooster would go to {f} in {p}.",
 lg2:"About your rooster",fName:"Rooster's name",fBreed:"Breed",fBreedPh:"e.g. Brahma, or 'not sure'",fAge:"Age",fLook:"What does he look like?",fTemper:"Personality",fReason:"Why does he need a new home?",fPhoto:"Photo of him (optional)",fNotes:"Favourite things, habits, treats",fNotesPh:"e.g. Loves corn, always crows first, follows the kids around",
@@ -504,8 +508,8 @@ sfNote:"Everything here is saved securely to your account.",
 sfNone:"No sign-ups yet. New sign-ups appear here.",lettersH:"Letters waiting for a reply",noPending:"No letters waiting. Every child has had a reply.",replyAs:"Reply as {c}",sendReply:"Send reply",sugg:"Suggested reply, edit as you like",appsH:"Sign-ups",from:"From",children:"Children",noneAdded:"none added",
 markRev:"Mark as reviewing",accept:"Accept",decline:"Decline",undo:"Undo decision",del:"Delete",sure:"Tap again to delete",
 homePh:"Mark as adopted, e.g. Adopted by a family with 6 hens on a farm by a lake",save:"Save",newsPh:"News for the kids, e.g. He found the sunniest spot in the meadow.",post:"Post news",
-ft1:"Rooster rescue farms in Norway, Canada, the USA, Italy and Spain",qH:"What families say",q1:"I wrote to Pepper and the farmer wrote back! He found apples under a tree and shared them with his friends. I'm glad he's happy.",q1b:"Emma, age 7",q2:"We hatched four roosters and only had room for one. Happy Roost made it so much easier to explain, and the kids love getting news about them.",q2b:"A parent in Sunnfjord",qNote:"Sample quote. Replace it with real words from families who use Happy Roost.",
-tagline:"Family Rooster Rescues",cH:"Contact us",cP:"Questions about how Happy Roost works, ideas, or something not working? Send us a message and we'll get back to you by email.",cTopic:"What is it about?",cT1:"A question",cT2:"Feedback",cT3:"Something isn't working",cMsg:"Message",cSend:"Send message",cOk:"Thanks, your message has been sent. We'll reply by email.",guestP:"Just looking? Try the whole site with our shared guest account. Everything you add can be seen by other guests, so use made-up names.",guestBtn:"Try it as a guest",guestBar:"You're using the shared guest account. Other guests can see what you add, so please use made-up names.",heroCard:"Fjordly Farm · waiting for a family",stripH:"Meet the roosters",stripP:"Every rooster at Happy Roost has a name, a personality and a flock of friends. Some are waiting for a family, and some have already found one.",
+ft1:"Rooster rescue farms in Norway, Canada, the USA, Italy and Spain",qH:"What families say",q1:"I wrote to Pepper and the farmer wrote back! He found apples under a tree and shared them with his friends. I'm glad he's happy.",q1b:"Emma, age 7",q2:"We hatched four roosters and only had room for one. Happy Roost made it so much easier to explain, and the kids love getting news about them.",q2b:"A parent in Sunnfjord",
+tagline:"Family Rooster Rescues",qk1:"I wrote to Rúni and Ingrid wrote back! She says he sits on the tallest rock and looks at the fjord. I want to see it one day.",qk1b:"Olav, age 6",qk2:"Snowball has fluffy feet and he jumps in the leaves. I check his page every day after school.",qk2b:"Mia, age 9",qp2:"Our girls were so worried when we couldn't keep both roosters. Now they write to Midnight every Sunday and read the replies at breakfast.",qp2b:"A mum in Newfoundland",cH:"Contact us",cP:"Questions about how Happy Roost works, ideas, or something not working? Send us a message and we'll get back to you by email.",cTopic:"What is it about?",cT1:"A question",cT2:"Feedback",cT3:"Something isn't working",cMsg:"Message",cSend:"Send message",cOk:"Thanks, your message has been sent. We'll reply by email.",guestP:"Just looking? Try the whole site with our shared guest account. Everything you add can be seen by other guests, so use made-up names.",guestBtn:"Try it as a guest",guestBar:"You're using the shared guest account. Other guests can see what you add, so please use made-up names.",heroCard:"Fjordly Farm · waiting for a family",stripH:"Meet the roosters",stripP:"Every rooster at Happy Roost has a name, a personality and a flock of friends. Some are waiting for a family, and some have already found one.",
 exFromKid:"From Emma, age 7",exKid:"Dear Pepper, do you like your new farm? I miss you every morning when I feed the hens. Do you have friends? Love, Emma",
 exFromFarm:"Reply from Lucia at Fattoria del Sole",exFarm:"Dear Emma, I read your letter to Pepper at the evening feed and he gave a big proud crow! He has lots of friends here, and his best friend Bruno shares the apples with him. He's happy and healthy, and he knows you still care about him.",
 ctaH:"Is there one rooster too many in your flock?",ctaP:"Read how Happy Roost works, then sign up your rooster in a few minutes.",ctaBtn:"How it works for parents",ftExplore:"Explore",ftGrown:"For grown-ups",ftParents:"For parents",signinH:"Grown-ups sign in",signinP:"Enter your email and we'll send you a sign-in link. No password needed.",sendLink:"Send sign-in link",linkSent:"Check your email and click the link to sign in.",signin:"Grown-ups sign in",signout:"Sign out",
@@ -519,7 +523,7 @@ pL1:"There are no real Happy Roost farms. No one collects, keeps or rehomes roos
 pL2:"The farms, caretakers and roosters are invented. The photos are AI-generated pictures, not real animals or places.",
 pL3:"Letters are not sent anywhere. You, the grown-up, write the caretaker's replies from the Farm office.",
 pL4:"What actually happens to your rooster is your family's decision and your responsibility.",
-pL5:"The quotes on the home page are samples, not real reviews.",
+pL5:"The families, children and quotes on the home page are part of the story, like the farms. They are not real reviews.",
 pH3:"How to use it",
 pS1:"Sign up your rooster and add your children's names.",
 pS2:"Open the Farm office (link at the bottom of every page) to accept the sign-up. Your children's rooster pages appear straight away.",
@@ -545,8 +549,8 @@ s4h:"Venter på en familie",s4:"Han bor fornøyd sammen med hanevennene sine på
 fiveH:"Utvalgte redningsgårder",fiveP:"Hver hane kommer til redningsgården i sitt eget land, så han slipper å reise langt. Der bor han i en glad haneflokk mens han venter på å bli adoptert.",
 ltrH:"Skriv et brev til hanen din",ltrP:"Barna kan skrive til hanen sin når de vil, for å høre hvordan han har det og fortelle at de fortsatt bryr seg. Dyrepasseren leser hvert brev for ham ved kveldsfôringen og skriver tilbake med nyheter.",ltrBtn:"Skriv et brev",
 farmsP:"Våre utvalgte redningsgårder. Hver gård har en dyrepasser som steller hanene hver dag mens de venter på adopsjon, leser opp brevene fra barna og svarer med nyheter.",keeper:"Dyrepasser",
-rP:"Haner som venter på en ny familie på gårdene våre, og haner som allerede er adoptert.",rNote:"Haner merket «Eksempel» er prøveprofiler. Godkjente haner dukker opp her automatisk.",
-example:"Eksempel",arrived:"Kom {d}",waiting:"Venter på en familie",adopted:"Adoptert",
+rP:"Haner som venter på en ny familie på gårdene våre, og haner som allerede er adoptert.",
+arrived:"Kom {d}",waiting:"Venter på en familie",adopted:"Adoptert",
 apP:"For voksne. Fortell oss om hanen din og legg til barna som skal få nyheter om ham. Vi ser på påmeldingen og gir deg beskjed.",
 lg1:"Om deg",fParent:"Ditt navn",fEmail:"E-post",fCountry:"Land",farmHint:"Hanen din kommer til {f} i {p}.",
 lg2:"Om hanen din",fName:"Hanens navn",fBreed:"Rase",fBreedPh:"f.eks. Brahma, eller «vet ikke»",fAge:"Alder",fLook:"Hvordan ser han ut?",fTemper:"Personlighet",fReason:"Hvorfor trenger han et nytt hjem?",fPhoto:"Bilde av ham (valgfritt)",fNotes:"Favorittingen, vaner, godbiter",fNotesPh:"f.eks. Elsker mais, galer alltid først, følger etter barna",
@@ -578,8 +582,8 @@ sfNote:"Alt her lagres trygt på kontoen din.",
 sfNone:"Ingen påmeldinger ennå. Nye påmeldinger dukker opp her.",lettersH:"Brev som venter på svar",noPending:"Ingen brev venter. Alle barna har fått svar.",replyAs:"Svar som {c}",sendReply:"Send svar",sugg:"Forslag til svar, endre som du vil",appsH:"Påmeldinger",from:"Fra",children:"Barn",noneAdded:"ingen lagt til",
 markRev:"Sett til vurdering",accept:"Godkjenn",decline:"Avslå",undo:"Angre avgjørelse",del:"Slett",sure:"Trykk igjen for å slette",
 homePh:"Merk som adoptert, f.eks. Adoptert av en familie med 6 høner på en gård ved et vann",save:"Lagre",newsPh:"Nyhet til barna, f.eks. Han har funnet den solrikeste plassen på enga.",post:"Legg ut nyhet",
-ft1:"Redningsgårder for haner i Norge, Canada, USA, Italia og Spania",qH:"Dette sier familiene",q1:"Jeg skrev til Pepper, og bonden skrev tilbake! Han fant epler under et tre og delte dem med vennene sine. Jeg er glad for at han har det fint.",q1b:"Emma, 7 år",q2:"Vi klekket fire haner og hadde bare plass til én. Happy Roost gjorde det så mye lettere å forklare, og barna elsker å få nyheter om dem.",q2b:"En forelder i Sunnfjord",qNote:"Eksempelsitat. Bytt det ut med ekte ord fra familier som bruker Happy Roost.",
-tagline:"Haneredning for familier",cH:"Kontakt oss",cP:"Spørsmål om hvordan Happy Roost fungerer, ideer, eller noe som ikke virker? Send oss en melding, så svarer vi på e-post.",cTopic:"Hva gjelder det?",cT1:"Et spørsmål",cT2:"Tilbakemelding",cT3:"Noe virker ikke",cMsg:"Melding",cSend:"Send melding",cOk:"Takk, meldingen din er sendt. Vi svarer på e-post.",guestP:"Vil du bare se? Prøv hele siden med den delte gjestekontoen vår. Andre gjester kan se alt du legger inn, så bruk oppdiktede navn.",guestBtn:"Prøv som gjest",guestBar:"Du bruker den delte gjestekontoen. Andre gjester kan se det du legger inn, så bruk oppdiktede navn.",heroCard:"Fjordly Farm · venter på en familie",stripH:"Møt hanene",stripP:"Hver hane på Happy Roost har et navn, en personlighet og en flokk med venner. Noen venter på en familie, og noen har allerede funnet en.",
+ft1:"Redningsgårder for haner i Norge, Canada, USA, Italia og Spania",qH:"Dette sier familiene",q1:"Jeg skrev til Pepper, og bonden skrev tilbake! Han fant epler under et tre og delte dem med vennene sine. Jeg er glad for at han har det fint.",q1b:"Emma, 7 år",q2:"Vi klekket fire haner og hadde bare plass til én. Happy Roost gjorde det så mye lettere å forklare, og barna elsker å få nyheter om dem.",q2b:"En forelder i Sunnfjord",
+tagline:"Haneredning for familier",qk1:"Jeg skrev til Rúni, og Ingrid skrev tilbake! Hun sier at han sitter på den høyeste steinen og ser på fjorden. Jeg vil se det en dag.",qk1b:"Olav, 6 år",qk2:"Snowball har fluffy føtter, og han hopper i løvet. Jeg sjekker siden hans hver dag etter skolen.",qk2b:"Mia, 9 år",qp2:"Jentene våre var så lei seg da vi ikke kunne beholde begge hanene. Nå skriver de til Midnight hver søndag og leser svarene til frokost.",qp2b:"En mamma i Newfoundland",cH:"Kontakt oss",cP:"Spørsmål om hvordan Happy Roost fungerer, ideer, eller noe som ikke virker? Send oss en melding, så svarer vi på e-post.",cTopic:"Hva gjelder det?",cT1:"Et spørsmål",cT2:"Tilbakemelding",cT3:"Noe virker ikke",cMsg:"Melding",cSend:"Send melding",cOk:"Takk, meldingen din er sendt. Vi svarer på e-post.",guestP:"Vil du bare se? Prøv hele siden med den delte gjestekontoen vår. Andre gjester kan se alt du legger inn, så bruk oppdiktede navn.",guestBtn:"Prøv som gjest",guestBar:"Du bruker den delte gjestekontoen. Andre gjester kan se det du legger inn, så bruk oppdiktede navn.",heroCard:"Fjordly Farm · venter på en familie",stripH:"Møt hanene",stripP:"Hver hane på Happy Roost har et navn, en personlighet og en flokk med venner. Noen venter på en familie, og noen har allerede funnet en.",
 exFromKid:"Fra Emma, 7 år",exKid:"Kjære Pepper, liker du deg på den nye gården? Jeg savner deg hver morgen når jeg gir hønene mat. Har du venner? Hilsen Emma",
 exFromFarm:"Svar fra Lucia på Fattoria del Sole",exFarm:"Kjære Emma, jeg leste brevet ditt for Pepper ved kveldsfôringen, og han galte stolt og høyt! Han har mange venner her, og bestevennen hans Bruno deler eplene med ham. Han er glad og frisk, og han vet at du fortsatt bryr deg om ham.",
 ctaH:"Er det én hane for mye i flokken din?",ctaP:"Les hvordan Happy Roost fungerer, og meld på hanen din på noen få minutter.",ctaBtn:"Slik fungerer det for foreldre",ftExplore:"Utforsk",ftGrown:"For voksne",ftParents:"For foreldre",signinH:"Logg inn for voksne",signinP:"Skriv inn e-posten din, så sender vi deg en innloggingslenke. Du trenger ikke passord.",sendLink:"Send innloggingslenke",linkSent:"Sjekk e-posten din og klikk på lenken for å logge inn.",signin:"Logg inn for voksne",signout:"Logg ut",
@@ -593,7 +597,7 @@ pL1:"Det finnes ingen ekte Happy Roost-gårder. Ingen henter, tar vare på eller
 pL2:"Gårdene, dyrepasserne og hanene er oppdiktet. Bildene er KI-genererte, ikke ekte dyr eller steder.",
 pL3:"Brevene sendes ikke noe sted. Du som voksen skriver svarene fra dyrepasseren på Gårdskontoret.",
 pL4:"Hva som faktisk skjer med hanen din, er familiens valg og ditt ansvar.",
-pL5:"Sitatene på forsiden er eksempler, ikke ekte anmeldelser.",
+pL5:"Familiene, barna og sitatene på forsiden er en del av fortellingen, akkurat som gårdene. De er ikke ekte anmeldelser.",
 pH3:"Slik bruker du siden",
 pS1:"Meld på hanen din og legg til navnene på barna.",
 pS2:"Åpne Gårdskontoret (lenken nederst på hver side) og godkjenn påmeldingen. Barnas hanesider dukker opp med en gang.",
