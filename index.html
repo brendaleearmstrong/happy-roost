@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Roost Rooster Rescue</title>
+<meta name="description" content="Happy Roost: a make-believe rooster rescue that helps children feel okay when a rooster leaves the family flock.">
+<link rel="icon" href="img/mark.svg">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1c26);--ink:light-dark(#14324a,#eef6fb);--muted:light-dark(#4b6477,#a9c2d4);--sun:light-dark(#8fd3ff,#16384f);--yel:#ffd43b;--red:#e8412c;--grass:#4caf50;--card:light-dark(#ffffff,#162a38);--line:light-dark(#cfe7f7,#24425a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,60px)}h2{font-size:clamp(30px,4.4vw,44px)}h3{font-size:23px;font-weight:400}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+a{color:var(--red)}
+img{display:block;max-width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:0;border:0;font:800 17px Nunito,sans-serif;cursor:pointer;text-decoration:none;background:var(--red);color:#fff;box-shadow:5px 5px 0 #14324a;margin:0 5px 5px 0}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #14324a}
+
+.btn.ghost{background:#fff;color:#14324a;box-shadow:inset 0 0 0 3px #14324a,5px 5px 0 #14324a}
+.btn.sm{min-height:44px;font-size:15px;padding:0 16px}
+:focus-visible{outline:3px solid #2f6b3a;outline-offset:3px}
+input,select,textarea{font:16px Nunito,sans-serif;width:100%;padding:12px 14px;border-radius:0;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+label{font-weight:800;display:block;margin-bottom:6px;font-size:15px}
+.muted{color:var(--muted)}.tiny{font-size:13px;color:var(--muted)}
+.lead{color:var(--muted);max-width:62ch;font-size:18px}
+[data-view]{display:none}[data-view].on{display:block}
+html{scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:2px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:70px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand b{display:block;font:400 27px/1 "Lilita One",sans-serif;letter-spacing:.3px}
+.brand small{display:block;font:800 11px/1.4 Nunito,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-top:3px}
+:root[data-theme=dark] .brand img{filter:brightness(0) invert(1)}
+.menu{display:flex;gap:4px;overflow-x:auto;align-items:center}
+.menu a{color:var(--ink);text-decoration:none;font-weight:800;font-size:15px;padding:10px 11px;border-radius:0;white-space:nowrap}
+.menu a:hover,.menu a.cur{background:var(--line)}
+.menu a.cta{background:var(--red);color:#fff;box-shadow:4px 4px 0 #14324a}
+.lang{display:flex;background:var(--card);border:2px solid var(--line);border-radius:0;padding:3px;flex:none}
+.lang button{border:0;background:transparent;color:var(--muted);font:800 14px Nunito,sans-serif;min-width:52px;min-height:38px;border-radius:0;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--yel);color:#14324a}
+@media(max-width:1180px){.menu{order:3;width:100%;padding-bottom:10px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home"><img src="img/mark.svg" alt="" width="50" height="48"><span><b>Happy Roost</b><small data-i="tagline">Family Rooster Rescues</small></span></a>
+  <nav class="menu" aria-label="Main">
+    <a href="#home" data-i="nHome">Home</a>
+    <a href="#farms" data-i="nFarms">Our farms</a>
+    <a href="#roosters" data-i="nRoosters">Meet the roosters</a>
+    <a href="#letters" data-i="nLetters">Write a letter</a>
+    <a href="#status" data-i="nStatus">Check status</a>
+    <a href="#apply" class="cta" data-i="nApply">Sign up a rooster</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language / Språk"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="no" aria-pressed="false">NO</button></div>
+</div></header>
+
+<!-- HOME -->
+<main data-view="home" class="on">
+<style>
+.hero{background:var(--sun);border-bottom:56px solid var(--grass)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-top:48px;padding-bottom:56px}
+.hero p{font-size:20px;max-width:42ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.photo{position:relative}
+.photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border:7px solid #fff;box-shadow:14px 14px 0 var(--yel)}
+.sticker{position:absolute;left:-14px;bottom:-18px;background:var(--yel);color:#14324a;border:3px solid #14324a;border-radius:0;padding:12px 18px;box-shadow:0 8px 20px rgba(0,0,0,.15);transform:rotate(-3deg)}
+.sticker b{font:400 30px "Lilita One",sans-serif;color:var(--red);display:block;line-height:1}
+.flags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.flags span{background:#fff;color:#14324a;border-radius:0;padding:4px 12px;font-weight:800;font-size:14px}
+:root[data-theme=dark] .flags span{background:rgba(0,0,0,.3)}
+@media (prefers-color-scheme:dark){.flags span{background:rgba(0,0,0,.3)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.sticker{left:12px}}
+</style>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1 data-i="h1">Your rooster is safe and happy here</h1>
+    <p data-i="heroP">Happy Roost is a family of rooster rescue farms around the world. When a flock has one rooster too many, he comes to stay with us, gets settled in, and then finds a flock of his very own.</p>
+    <div class="cta"><a class="btn" href="#apply" data-i="nApply">Sign up a rooster</a><a class="btn ghost" href="#roosters" data-i="nRoosters">Meet the roosters</a></div>
+    <div class="flags" id="flags"></div>
+  </div>
+  <div class="photo"><img src="img/hero.jpg" alt="" width="768" height="512"><div class="sticker"><b id="countHomes">318</b><span data-i="stick">roosters with new flocks</span></div></div>
+</div></div>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.steps div{background:var(--card);border:3px solid #14324a;box-shadow:6px 6px 0 var(--sun);border-radius:0;padding:22px}
+.steps b{display:grid;place-items:center;width:46px;height:46px;border-radius:0;background:var(--yel);font:400 22px "Lilita One",sans-serif;margin-bottom:12px;color:#14324a}
+.steps p{margin:0;color:var(--muted)}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="wrap">
+  <h2 data-i="howH">How it works</h2>
+  <p class="lead" data-i="howP"></p>
+  <div class="steps">
+    <div><b>1</b><h3 data-i="s1h"></h3><p data-i="s1"></p></div>
+    <div><b>2</b><h3 data-i="s2h"></h3><p data-i="s2"></p></div>
+    <div><b>3</b><h3 data-i="s3h"></h3><p data-i="s3"></p></div>
+    <div><b>4</b><h3 data-i="s4h"></h3><p data-i="s4"></p></div>
+  </div>
+</div></section>
+
+<style>
+.quotes{background:var(--card)}
+.qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;margin-top:26px}
+.q{margin:0;border:3px solid #14324a;padding:28px;background:var(--bg);box-shadow:8px 8px 0 var(--sun)}
+.q.kid{box-shadow:8px 8px 0 var(--yel)}
+.q blockquote{margin:0;font:400 25px/1.3 "Lilita One",sans-serif}
+.q figcaption{margin-top:14px;font-weight:800;color:var(--muted)}
+@media(max-width:760px){.qgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="quotes"><div class="wrap">
+  <h2 data-i="qH">What families say</h2>
+  <div class="qgrid">
+    <figure class="q kid"><blockquote data-i="q1"></blockquote><figcaption data-i="q1b"></figcaption></figure>
+    <figure class="q"><blockquote data-i="q2"></blockquote><figcaption data-i="q2b"></figcaption></figure>
+  </div>
+  <p class="tiny" style="margin-top:20px" data-i="qNote"></p>
+</div></section>
+
+<style>
+.farmrow{background:#3f9c48;color:#fff}
+:root[data-theme=dark] .farmrow{background:#1d3f24}
+@media (prefers-color-scheme:dark){.farmrow{background:#1d3f24}}:root[data-theme=light] .farmrow{background:#3f9c48}
+.farmrow .lead{color:#eaf7e8}
+.fgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:26px}
+.fcard{background:#14324a;border-radius:0;overflow:hidden;color:#fff;text-decoration:none}
+.fcard img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.fcard div{padding:12px 16px 16px}
+.fcard b{font:400 19px "Lilita One",sans-serif;display:block}
+.fcard span{font-size:14px;color:#dcefd9}
+@media(max-width:1000px){.fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="farmrow"><div class="wrap">
+  <h2 data-i="fiveH">Five farms, one big flock</h2>
+  <p class="lead" data-i="fiveP"></p>
+  <div class="fgrid" id="farmCards"></div>
+</div></section>
+
+<style>
+.ltr .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.ltr img{aspect-ratio:3/2;object-fit:cover;width:100%;border:7px solid #fff;box-shadow:14px 14px 0 var(--sun)}
+@media(max-width:820px){.ltr .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ltr"><div class="wrap">
+  <img src="img/letters.jpg" alt="" width="646" height="431">
+  <div>
+    <h2 data-i="ltrH">Write your rooster a letter</h2>
+    <p class="lead" data-i="ltrP"></p>
+    <a class="btn" href="#letters" data-i="ltrBtn">Write a letter</a>
+  </div>
+</div></section>
+</main>
+
+<main id="gate" hidden></main>
+
+<!-- FARMS -->
+<main data-view="farms">
+<style>
+.farm{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding:28px 0;border-bottom:2px solid var(--line)}
+.farm:nth-child(even) img{order:2}
+.farm img{border-radius:0;aspect-ratio:3/2;object-fit:cover;width:100%}
+.farm .where{font-weight:800;color:var(--red)}
+@media(max-width:760px){.farm{grid-template-columns:minmax(0,1fr)}.farm:nth-child(even) img{order:0}}
+</style>
+<section><div class="wrap">
+  <h2 data-i="nFarms">Our farms</h2>
+  <p class="lead" data-i="farmsP"></p>
+  <div id="farmList"></div>
+</div></section>
+</main>
+
+<!-- ROOSTERS -->
+<main data-view="roosters">
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;margin-top:26px}
+.rc{background:var(--card);border:3px solid #14324a;border-radius:0;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s}
+.rc:hover{transform:translateY(-3px)}
+.rc img{aspect-ratio:1;object-fit:cover;width:100%}
+.rc div{padding:14px 18px 18px}
+.rc h3{margin:0}
+.chip{display:inline-block;font-size:13px;font-weight:800;border-radius:0;padding:3px 12px;background:var(--yel);color:#14324a}
+.chip.green{background:#d9efd5;color:#1f4d27}.chip.red{background:#fbd9d3;color:#8a2216}
+</style>
+<section><div class="wrap">
+  <h2 data-i="nRoosters">Meet the roosters</h2>
+  <p class="lead" data-i="rP"></p>
+  <div class="grid" id="board"></div>
+  
+</div></section>
+</main>
+
+<!-- APPLY -->
+<main data-view="apply">
+<style>
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.form .full{grid-column:1/-1}
+fieldset{border:2px solid var(--line);border-radius:0;padding:24px;margin:0 0 22px;background:var(--card)}
+legend{font:400 22px "Lilita One",sans-serif;padding:0 10px}
+.kidrow{display:flex;gap:10px;align-items:end;margin-bottom:10px;flex-wrap:wrap}
+.kidrow>div{flex:1 1 160px}
+.x{background:none;border:2px solid var(--line);border-radius:0;min-height:46px;min-width:46px;font:800 18px Nunito,sans-serif;color:var(--muted);cursor:pointer}
+.confirm{background:var(--card);border:2px solid var(--line);border-radius:0;padding:28px}
+.ref{font:400 34px "Lilita One",sans-serif;color:var(--red);margin:0}
+@media(max-width:640px){.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="wrap" style="max-width:880px">
+  <h2 data-i="nApply">Sign up a rooster</h2>
+  <p class="lead" data-i="apP"></p>
+  <p style="margin:-6px 0 22px"><a href="#parents" data-i="apRead">Please read the note for parents first.</a></p>
+  <form id="applyForm">
+    <fieldset><legend data-i="lg1">About you</legend><div class="form">
+      <div><label for="fParent" data-i="fParent">Your name</label><input id="fParent" required autocomplete="name"></div>
+      <div><label for="fEmail" data-i="fEmail">Email</label><input id="fEmail" type="email" autocomplete="email"></div>
+      <div class="full"><label for="fCountry" data-i="fCountry">Country</label><select id="fCountry"></select><p class="tiny" id="farmHint" style="margin:6px 0 0"></p></div>
+    </div></fieldset>
+    <fieldset><legend data-i="lg2">About your rooster</legend><div class="form">
+      <div><label for="fName" data-i="fName">Rooster's name</label><input id="fName" required></div>
+      <div><label for="fBreed" data-i="fBreed">Breed</label><input id="fBreed" data-ph="fBreedPh"></div>
+      <div><label for="fAge" data-i="fAge">Age</label><select id="fAge" data-opts="age"></select></div>
+      <div><label for="fLook" data-i="fLook">What does he look like?</label><select id="fLook" data-opts="look"></select></div>
+      <div><label for="fTemper" data-i="fTemper">Personality</label><select id="fTemper" data-opts="temper"></select></div>
+      <div><label for="fReason" data-i="fReason">Why does he need a new home?</label><select id="fReason" data-opts="reason"></select></div>
+      <div class="full"><label for="fPhoto" data-i="fPhoto">Photo of him (optional)</label><input id="fPhoto" type="file" accept="image/*"></div>
+      <div class="full"><label for="fNotes" data-i="fNotes">Favourite things, habits, treats</label><textarea id="fNotes" rows="3" data-ph="fNotesPh"></textarea></div>
+    </div></fieldset>
+    <fieldset><legend data-i="lg3">Children who get updates</legend>
+      <p class="muted" style="margin-top:0" data-i="kidsP"></p>
+      <div id="kids"></div>
+      <button class="btn ghost sm" type="button" id="addKid" data-i="addKid">+ Add another child</button>
+    </fieldset>
+    <button class="btn" type="submit" data-i="send">Send sign-up</button>
+  </form>
+  <div id="applyDone" hidden></div>
+</div></section>
+</main>
+
+<!-- MY ROOSTERS -->
+<main data-view="status">
+<style>
+.track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 26px}
+.track span{padding:12px 14px;border-radius:0;background:var(--card);border:2px solid var(--line);font-weight:800;font-size:15px;color:var(--muted)}
+.track span.done{background:#d9efd5;border-color:#a8d6a0;color:#1f4d27}.track span.bad{background:#fbd9d3;border-color:#f0a99d;color:#8a2216}
+.letterhead{border-radius:0;padding:38px clamp(20px,5vw,52px);background:#fffefa;color:#14324a;max-width:720px;box-shadow:0 10px 34px rgba(60,40,0,.14)}
+.letterhead .lh{display:flex;gap:16px;align-items:center;border-bottom:4px solid #ffd43b;padding-bottom:16px;margin-bottom:22px;flex-wrap:wrap}
+.letterhead .lh img{width:76px;height:76px;border-radius:0;object-fit:cover}
+.letterhead .lh b{font:400 22px "Lilita One",sans-serif;display:block}
+.letterhead .lh small{color:#6b5d4f}
+.letterhead p{margin:0 0 14px}
+.stamp{display:inline-block;border:4px solid #2f6b3a;color:#2f6b3a;font:400 22px "Lilita One",sans-serif;padding:4px 16px;border-radius:0;transform:rotate(-5deg);margin:0 0 16px}
+.stamp.no{border-color:#d23a2a;color:#d23a2a}
+.sign{font:400 26px "Lilita One",sans-serif;color:#2f6b3a;margin-bottom:0!important}
+.passes{display:grid;gap:12px;margin-top:22px;max-width:720px}
+.pass{display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--yel);color:#14324a;border-radius:0;padding:14px 18px;flex-wrap:wrap}
+.pass b{font:400 20px "Lilita One",sans-serif}
+</style>
+<style>
+.mine{border-top:3px solid #14324a;padding-top:26px;margin-top:30px}
+.kidlink{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.kidlink input{flex:1 1 260px;font-size:14px}
+</style>
+<section><div class="wrap" style="max-width:880px">
+  <h2 data-i="nStatus">My roosters</h2>
+  <div id="statusOut" aria-live="polite"></div>
+</div></section>
+</main>
+
+<!-- SIGN IN -->
+<main data-view="signin">
+<style>.signbox{max-width:520px;border:3px solid #14324a;background:var(--card);padding:28px;box-shadow:8px 8px 0 var(--sun)}.signbox form{display:grid;gap:14px;margin-top:16px}</style>
+<section><div class="wrap">
+  <div class="signbox">
+    <h2 data-i="signinH">Grown-ups sign in</h2>
+    <p class="muted" data-i="signinP"></p>
+    <form id="signinForm"><label for="sEmail" data-i="fEmail">Email</label><input id="sEmail" type="email" required autocomplete="email"><button class="btn" type="submit" data-i="sendLink">Send sign-in link</button></form>
+    <div id="signinMsg" role="status" style="margin-top:14px"></div>
+  </div>
+</div></section>
+</main>
+
+<!-- PROFILE / KID PAGE -->
+<main data-view="profile">
+<style>
+.kidhead{background:var(--sun);color:#14324a;border-bottom:40px solid var(--grass)}
+.kidhead .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;padding-top:40px;padding-bottom:40px}
+.kidhead img{aspect-ratio:1;object-fit:cover;width:100%;max-width:440px;justify-self:center;border:7px solid #fff;box-shadow:14px 14px 0 var(--yel)}
+.pc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:14px 0 0}
+dt{opacity:.75}dd{margin:0;font-weight:800}
+.news{background:var(--card);border:2px solid var(--line);border-radius:0;padding:18px 20px;margin-bottom:14px}
+.news b{display:block;font-size:14px;color:var(--muted)}
+.farmmini{border-radius:0;overflow:hidden;background:var(--card);border:2px solid var(--line)}
+.farmmini img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.farmmini div{padding:14px 18px}
+.flock{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;margin-top:22px}
+.mate{background:var(--card);border:2px solid var(--line);border-radius:0;overflow:hidden}
+.mate img{aspect-ratio:1;object-fit:cover;width:100%}
+.mate div{padding:10px 14px 14px}.mate b{font:400 18px "Lilita One",sans-serif;display:block}.mate span{font-size:14px;color:var(--muted)}
+.mate.me{border-color:var(--red);box-shadow:6px 6px 0 var(--yel)}
+.flockphoto{border-radius:0;aspect-ratio:3/2;object-fit:cover;width:100%;margin-top:22px}
+@media(max-width:820px){.kidhead .wrap,.pc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div id="profileOut"></div>
+</main>
+
+<!-- LETTERS -->
+<main data-view="letters">
+<style>
+.lw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.lw form{display:grid;gap:14px;background:var(--card);border:2px solid var(--line);border-radius:0;padding:24px;align-self:start}
+.wall{display:grid;gap:16px}
+.paper{background:#fffefa;color:#14324a;border-radius:0;padding:20px 22px;box-shadow:0 4px 14px rgba(60,40,0,.12);transform:rotate(-.8deg);position:relative}
+.paper:nth-child(even){transform:rotate(.9deg)}
+.paper::before{content:"";position:absolute;top:-10px;left:50%;width:16px;height:28px;margin-left:-8px;background:#c99a5b;border-radius:0}
+.paper p{margin:0 0 6px;white-space:pre-wrap}
+.paper .tiny{color:#8a7a66}
+.reply{margin-top:14px;padding:12px 16px;background:#fff3c4;border-radius:0;white-space:pre-wrap}
+.reply b{display:block;font-size:14px;color:#6b5d4f}
+.pend textarea{min-height:170px}
+.sent{background:#d9efd5;color:#1f4d27;padding:14px 18px;border-radius:0;font-weight:800}
+@media(max-width:820px){.lw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="wrap">
+  <h2 data-i="ltrH">Write your rooster a letter</h2>
+  <p class="lead" data-i="lwP"></p>
+  <div class="lw">
+    <div id="letterGate"></div>
+    <form id="letterForm">
+      <div><label for="lTo" data-i="lTo">Which rooster is it for?</label><select id="lTo" required></select></div>
+      <div><label for="lFrom" data-i="fParent">Your name</label><input id="lFrom" required></div>
+      <div><label for="lMsg" data-i="lMsg">Your letter</label><textarea id="lMsg" rows="7" required data-ph="lMsgPh"></textarea></div>
+      <button class="btn" type="submit" data-i="lSend">Send my letter</button>
+      <div id="sent" role="status"></div>
+    </form>
+    <div><h3 data-i="wallH">On the barn wall</h3><div class="wall" id="wall"></div></div>
+  </div>
+</div></section>
+</main>
+
+<!-- PARENTS -->
+<main data-view="parents">
+<style>
+.note{max-width:820px}
+.note h3{margin-top:30px}
+.note ul{padding-left:22px}.note li{margin-bottom:8px}
+.callout{border:3px solid #14324a;background:var(--yel);color:#14324a;padding:20px 24px;box-shadow:8px 8px 0 var(--sun);font-weight:800;font-size:18px}
+</style>
+<section><div class="wrap note">
+  <h2 data-i="pH">A note for parents</h2>
+  <div class="callout" data-i="pCallout"></div>
+  <h3 data-i="pH1"></h3><p data-i="pP1"></p>
+  <h3 data-i="pH2"></h3><ul><li data-i="pL1"></li><li data-i="pL2"></li><li data-i="pL3"></li><li data-i="pL4"></li><li data-i="pL5"></li></ul>
+  <h3 data-i="pH3"></h3><ol><li data-i="pS1"></li><li data-i="pS2"></li><li data-i="pS3"></li><li data-i="pS4"></li></ol>
+  <h3 data-i="pH4"></h3><p data-i="pP4"></p>
+  <p style="margin-top:28px"><a class="btn" href="#apply" data-i="pBtn"></a></p>
+</div></section>
+</main>
+
+<!-- STAFF -->
+<main data-view="staff">
+<style>
+.app{background:var(--card);border:2px solid var(--line);border-radius:0;padding:18px;margin-bottom:16px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px}
+.app img{border-radius:0;aspect-ratio:1;object-fit:cover;width:100%}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.addupd{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.addupd input{flex:1 1 220px}
+@media(max-width:520px){.app{grid-template-columns:minmax(0,1fr)}.app img{max-width:160px}}
+</style>
+<section><div class="wrap" style="max-width:920px">
+  <h2 data-i="ftOffice">Farm office</h2>
+  <p class="lead" data-i="sfP"></p>
+  <div id="staffOut"></div>
+  <p class="tiny" data-i="sfNote"></p>
+</div></section>
+</main>
+
+<style>
+footer{background:#14324a;color:#d6ecfa;padding:40px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font:400 22px "Lilita One",sans-serif;color:#ffd43b;display:block}
+footer a{color:#d6ecfa}
+</style>
+<footer><div class="wrap">
+  <div><b>Happy Roost</b><span data-i="tagline" style="display:block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:#8fd3ff;margin-bottom:6px"></span><span data-i="ft1"></span></div>
+  <div><a href="#parents" data-i="ftParents">For parents</a> · <a href="#staff" data-i="ftOffice">Farm office</a> · <a href="#signin" id="authLink" data-i="signin">Grown-ups sign in</a></div>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script>
+{
+const T={
+en:{
+nHome:"Home",nFarms:"Our farms",nRoosters:"Meet the roosters",nLetters:"Write a letter",nStatus:"My roosters",nApply:"Sign up a rooster",
+h1:"Your rooster is safe and happy here",
+heroP:"Happy Roost is a family of rooster rescues with farms around the world. When a flock has one rooster too many, he comes to stay at one of our rescues. He lives there with a happy flock of other roosters while he waits to be adopted by a new family.",
+stick:"roosters adopted so far",
+howH:"How it works",howP:"Most flocks can only have one boss rooster. When young roosters grow up, there are often too many, and they start to squabble. That's where we come in.",
+s1h:"Sign him up",s1:"A grown-up tells us about the rooster and adds the children who will get news about him.",
+s2h:"We check for room",s2:"The farm closest to you looks at his details and makes sure there's a warm spot on the roost.",
+s3h:"Welcome letter",s3:"Once he's accepted, the family gets an approval letter and the day he'll arrive.",
+s4h:"Letters and news",s4:"Each child gets their own rooster page. They can write to him any time, and his caretaker writes back with news.",
+fiveH:"Our featured rescues",fiveP:"Every rooster goes to the rescue in his own country, so he never has to travel far. There he lives in a happy all-rooster flock while he waits to be adopted.",
+ltrH:"Write your rooster a letter",ltrP:"Children can write to their rooster any time to ask how he is and to let him know they still care. The caretaker reads every letter to him at the evening feed and writes back with an update.",ltrBtn:"Write a letter",
+farmsP:"Our featured rescue farms. Each one is run by a caretaker who looks after the roosters every day while they wait for adoption, reads out the children's letters and writes back with news.",keeper:"Caretaker",
+rP:"Roosters waiting at our rescues for a new family, and roosters who have already been adopted.",rNote:"Roosters marked \"Example\" are sample residents. Approved roosters appear here automatically.",
+example:"Example",arrived:"Arrived {d}",waiting:"Waiting for a family",adopted:"Adopted",
+apP:"For grown-ups. Tell us about your rooster and add the children who should get news about him. We'll review it and let you know.",
+lg1:"About you",fParent:"Your name",fEmail:"Email",fCountry:"Country",farmHint:"Your rooster would go to {f} in {p}.",
+lg2:"About your rooster",fName:"Rooster's name",fBreed:"Breed",fBreedPh:"e.g. Brahma, or 'not sure'",fAge:"Age",fLook:"What does he look like?",fTemper:"Personality",fReason:"Why does he need a new home?",fPhoto:"Photo of him (optional)",fNotes:"Favourite things, habits, treats",fNotesPh:"e.g. Loves corn, always crows first, follows the kids around",
+lg3:"Children who get updates",kidsP:"Each child gets their own rooster page with news from the farm and a place to write letters.",kidName:"Child's first name",kidPh:"e.g. Emma",addKid:"+ Add another child",send:"Send sign-up",
+confH:"Thank you! We've got {n}'s sign-up",confRef:"Your reference number is",confP:"{f} in {p} will review it. Accept it in the Farm office, then find the approval letter and the children's private rooster pages under My roosters.",again:"Sign up another rooster",
+stH:"Check a sign-up",stP:"Enter your reference number or your rooster's name.",stPh:"e.g. HR-2026-0142 or Pepper",
+received:"Received",reviewing:"Being reviewed",accepted:"Accepted",declined:"Not accepted",sent:"Sent {d}",
+inQueue:"Your sign-up is in the queue. Please check back soon.",inReview:"The farm is reviewing your sign-up right now. Please check back soon.",
+notFound:"We couldn't find a sign-up matching \"{q}\". Please check the reference number on your confirmation.",
+kidPass:"{k}'s rooster page",kidPassSub:"News about {n} and a place to write him letters",open:"Open",seePage:"See {n}'s page",
+lhSub:"A Happy Roost farm",dear:"Dear {p},",family:"family",stampOK:"ACCEPTED",stampNo:"NOT THIS TIME",
+ok1:"Thank you for signing up <b>{n}</b>. We are happy to tell you that there is a warm spot waiting for him here at {f}.",
+ok2:"{n} will arrive at the farm on <b>{d}</b>. He'll join our happy flock of rescue roosters, with lots of room to explore and plenty of new friends, while he waits to be adopted by a new family.",
+okKids:"Please tell {k} that {n} is in very good hands. Each of them has their own rooster page. They can write to him any time, and I'll write back with news.",
+okNoKids:"Thank you for looking after {n} so well. You can follow his news on his rooster page.",
+no1:"Thank you for signing up <b>{n}</b>. Our henhouse is full for this season, so we can't welcome him right now.",no2:"We've kept his details and will be in touch as soon as a spot opens up.",
+love:"With love from the farm,",ctk:"Caretaker, {f}",and:"and",
+notReadyH:"This page isn't ready yet",notReadyP:"It will appear once the farm has accepted the rooster.",
+hi:"Hi {k}!",newsFrom:"News from {n}",kidIntro:"{n} is safe and happy at {f} in {p}. {c} the caretaker writes here whenever there's news.",
+dBreed:"Breed",dTemper:"Personality",dArr:"Arrived",dNow:"Now",settling:"Living at {f} while he waits for a family",rooster:"Rooster",flockH:"{n}'s flock",flockP:"These are the roosters {n} lives with at {f}. They eat, explore and dust-bathe together every day.",flockYou:"This is {n}",replyFrom:"Reply from {c}",waitReply:"{c} will write back soon",
+newsH:"News from the farm",fromK:"from {c}",noNews:"{n} is busy exploring his new home. {c} will post his first news very soon!",
+lettersTo:"Letters to {n}",noLetters:"No letters yet. Be the first!",writeN:"Write {n} a letter",
+lwP:"Ask how he is doing, or just tell him you still care. Your letter goes straight to his farm, the caretaker reads it to him at the evening feed, and writes back with an update.",
+lTo:"Which rooster is it for?",lToPh:"Your rooster's name",lMsg:"Your letter",lMsgPh:"Dear rooster, I hope you like the farm. I miss you!",lSend:"Send my letter",wallH:"On the barn wall",
+emptyWall:"No letters on the wall yet. Yours could be the first!",readOut:"Read out at the evening feed · {d}",loveFrom:"Love, {f}",
+sentMsg:"Your letter is on its way, {f}! {c} will read it to {t} at the evening feed and write back with news about him.",theCaretaker:"The caretaker",
+ftOffice:"Farm office",sfP:"For grown-ups only. Review sign-ups, accept or decline them, and post news that the children will see on their rooster pages. This page isn't in the menu.",
+sfNote:"Everything here is saved securely to your account.",
+sfNone:"No sign-ups yet. New sign-ups appear here.",lettersH:"Letters waiting for a reply",noPending:"No letters waiting. Every child has had a reply.",replyAs:"Reply as {c}",sendReply:"Send reply",sugg:"Suggested reply, edit as you like",appsH:"Sign-ups",from:"From",children:"Children",noneAdded:"none added",
+markRev:"Mark as reviewing",accept:"Accept",decline:"Decline",undo:"Undo decision",del:"Delete",sure:"Tap again to delete",
+homePh:"Mark as adopted, e.g. Adopted by a family with 6 hens on a farm by a lake",save:"Save",newsPh:"News for the kids, e.g. He found the sunniest spot in the meadow.",post:"Post news",
+ft1:"Rooster rescue farms in Norway, Canada, the USA, Italy and Spain",qH:"What families say",q1:"I wrote to Pepper and the farmer wrote back! He found apples under a tree and shared them with his friends. I'm glad he's happy.",q1b:"Emma, age 7",q2:"We hatched four roosters and only had room for one. Happy Roost made it so much easier to explain, and the kids love getting news about them.",q2b:"A parent in Sunnfjord",qNote:"Sample quotes. Replace them with real words from families who use Happy Roost.",
+tagline:"Family Rooster Rescues",ftParents:"For parents",signinH:"Grown-ups sign in",signinP:"Enter your email and we'll send you a sign-in link. No password needed.",sendLink:"Send sign-in link",linkSent:"Check your email and click the link to sign in.",signin:"Grown-ups sign in",signout:"Sign out",
+needSignin:"Please sign in first. Only grown-ups can sign up roosters and use the Farm office.",goSignin:"Sign in",myNone:"You haven't signed up any roosters yet.",kidLinkH:"Private rooster pages for the children",kidLinkP:"Open a link on your child's device, or save it as a bookmark for them. Anyone with the link can see that page, so only share it with your family.",copy:"Copy",copied:"Copied!",
+letterNeed:"To write to your rooster, open your own rooster page. A grown-up can find the link under My roosters.",letterNone:"Once a rooster has been accepted, you can write to him here.",err:"Something went wrong. Please try again.",saving:"Saving…",apRead:"Please read the note for parents first.",
+pH:"A note for parents",
+pCallout:"Happy Roost is pretend. The farms, caretakers, roosters and letters are a make-believe story, like Santa's workshop, to help children feel okay when a rooster leaves the family flock.",
+pH1:"Why this exists",pP1:"Many families who keep chickens end up with more roosters than their flock can handle. Children often get very attached, and it can be hard to explain where a rooster has gone. Happy Roost gives you a gentle, happy story to tell: he went to a rescue farm, he has rooster friends, he's waiting for a new family, and you can still write to him.",
+pH2:"What you should know",
+pL1:"There are no real Happy Roost farms. No one collects, keeps or rehomes roosters through this site.",
+pL2:"The farms, caretakers and roosters are invented. The photos are AI-generated pictures, not real animals or places.",
+pL3:"Letters are not sent anywhere. You, the grown-up, write the caretaker's replies from the Farm office.",
+pL4:"What actually happens to your rooster is your family's decision and your responsibility.",
+pL5:"The quotes on the home page are samples, not real reviews.",
+pH3:"How to use it",
+pS1:"Sign up your rooster and add your children's names.",
+pS2:"Open the Farm office (link at the bottom of every page) to accept the sign-up. Your children's rooster pages appear straight away.",
+pS3:"Show your children their page. They can see their rooster with his flock and write to him.",
+pS4:"Visit the Farm office now and then to answer letters and post news. A friendly reply is written for you, and you can change it.",
+pH4:"Your information",pP4:"You sign in with your email, and your sign-ups, letters and replies are stored securely in your own account, so they're there every time you come back, on any device. Other families can't see them. Each child's rooster page has its own private link. We count anonymous page visits to improve the site, but never store names or emails with them. Please don't put anything sensitive in the forms; first names are enough.",
+pBtn:"I understand, sign up a rooster",ft2:"Farm visits by appointment only",
+countries:{NO:"Norway",CA:"Canada",US:"USA",IT:"Italy",ES:"Spain"},
+places:{NO:"Sunnfjord, Norway",CA:"Newfoundland, Canada",US:"Vermont, USA",IT:"Tuscany, Italy",ES:"Andalusia, Spain"},
+blurbs:{NO:"A red farmhouse with a grass roof on a hillside above the fjord. The roosters sleep in a cosy timber henhouse and spend summer days in the meadow.",CA:"A blue farmhouse on a grassy hill above a rocky Atlantic cove. The roosters crow at the fishing boats each morning and snooze in the sea breeze.",US:"A white farmhouse and a red barn in the green hills. The roosters have a huge pasture with a split-rail fence that's perfect for crowing on.",IT:"An old stone farmhouse among olive trees and cypresses. The roosters nap in the shade and watch the sunset over the golden hills.",ES:"A white farmhouse covered in pink flowers, with a sunny courtyard and an olive grove where the roosters love to dust-bathe."},
+opt:{}
+},
+no:{
+nHome:"Hjem",nFarms:"Gårdene våre",nRoosters:"Møt hanene",nLetters:"Skriv et brev",nStatus:"Mine haner",nApply:"Meld på en hane",
+h1:"Hanen din er trygg og glad her",
+heroP:"Happy Roost er en familie av redningsgårder for haner, med gårder over hele verden. Når en flokk har én hane for mye, kommer han og bor på en av gårdene våre. Der bor han i en glad flokk med andre haner mens han venter på å bli adoptert av en ny familie.",
+stick:"haner adoptert så langt",
+howH:"Slik fungerer det",howP:"De fleste flokker kan bare ha én sjefshane. Når unghanene vokser opp, blir det ofte for mange, og de begynner å krangle. Det er da vi stiller opp.",
+s1h:"Meld ham på",s1:"En voksen forteller oss om hanen og legger til barna som skal få nyheter om ham.",
+s2h:"Vi sjekker plassen",s2:"Gården nærmest deg ser på opplysningene hans og sørger for at det er en varm plass på vaglen.",
+s3h:"Velkomstbrev",s3:"Når han er godkjent, får familien et godkjenningsbrev og datoen han kommer til gården.",
+s4h:"Brev og nyheter",s4:"Hvert barn får sin egen haneside. De kan skrive til ham når de vil, og dyrepasseren svarer med nyheter.",
+fiveH:"Utvalgte redningsgårder",fiveP:"Hver hane kommer til redningsgården i sitt eget land, så han slipper å reise langt. Der bor han i en glad haneflokk mens han venter på å bli adoptert.",
+ltrH:"Skriv et brev til hanen din",ltrP:"Barna kan skrive til hanen sin når de vil, for å høre hvordan han har det og fortelle at de fortsatt bryr seg. Dyrepasseren leser hvert brev for ham ved kveldsfôringen og skriver tilbake med nyheter.",ltrBtn:"Skriv et brev",
+farmsP:"Våre utvalgte redningsgårder. Hver gård har en dyrepasser som steller hanene hver dag mens de venter på adopsjon, leser opp brevene fra barna og svarer med nyheter.",keeper:"Dyrepasser",
+rP:"Haner som venter på en ny familie på gårdene våre, og haner som allerede er adoptert.",rNote:"Haner merket «Eksempel» er prøveprofiler. Godkjente haner dukker opp her automatisk.",
+example:"Eksempel",arrived:"Kom {d}",waiting:"Venter på en familie",adopted:"Adoptert",
+apP:"For voksne. Fortell oss om hanen din og legg til barna som skal få nyheter om ham. Vi ser på påmeldingen og gir deg beskjed.",
+lg1:"Om deg",fParent:"Ditt navn",fEmail:"E-post",fCountry:"Land",farmHint:"Hanen din kommer til {f} i {p}.",
+lg2:"Om hanen din",fName:"Hanens navn",fBreed:"Rase",fBreedPh:"f.eks. Brahma, eller «vet ikke»",fAge:"Alder",fLook:"Hvordan ser han ut?",fTemper:"Personlighet",fReason:"Hvorfor trenger han et nytt hjem?",fPhoto:"Bilde av ham (valgfritt)",fNotes:"Favorittingen, vaner, godbiter",fNotesPh:"f.eks. Elsker mais, galer alltid først, følger etter barna",
+lg3:"Barn som får nyheter",kidsP:"Hvert barn får sin egen haneside med nyheter fra gården og et sted å skrive brev.",kidName:"Barnets fornavn",kidPh:"f.eks. Emma",addKid:"+ Legg til et barn til",send:"Send påmelding",
+confH:"Tusen takk! Vi har fått påmeldingen for {n}",confRef:"Referansenummeret ditt er",confP:"{f} i {p} ser på den nå. Godkjenn den på Gårdskontoret, og finn så godkjenningsbrevet og barnas private hanesider under Mine haner.",again:"Meld på en hane til",
+stH:"Sjekk en påmelding",stP:"Skriv inn referansenummeret eller navnet på hanen din.",stPh:"f.eks. HR-2026-0142 eller Pepper",
+received:"Mottatt",reviewing:"Blir vurdert",accepted:"Godkjent",declined:"Ikke godkjent",sent:"Sendt {d}",
+inQueue:"Påmeldingen din står i kø. Sjekk igjen snart.",inReview:"Gården vurderer påmeldingen din nå. Sjekk igjen snart.",
+notFound:"Vi fant ingen påmelding som passer med «{q}». Sjekk referansenummeret i bekreftelsen din.",
+kidPass:"Hanesiden til {k}",kidPassSub:"Nyheter om {n} og et sted å skrive brev til ham",open:"Åpne",seePage:"Se siden til {n}",
+lhSub:"En Happy Roost-gård",dear:"Kjære {p},",family:"familie",stampOK:"GODKJENT",stampNo:"IKKE DENNE GANGEN",
+ok1:"Takk for at dere meldte på <b>{n}</b>. Vi er glade for å fortelle at det venter en varm plass på ham her på {f}.",
+ok2:"{n} kommer til gården <b>{d}</b>. Han blir med i den glade flokken vår av redningshaner, med masse plass å utforske og mange nye venner, mens han venter på å bli adoptert av en ny familie.",
+okKids:"Si gjerne til {k} at {n} er i veldig gode hender. Alle har sin egen haneside. De kan skrive til ham når de vil, og jeg svarer med nyheter.",
+okNoKids:"Takk for at dere har passet så godt på {n}. Dere kan følge med på nyhetene hans på hanesiden.",
+no1:"Takk for at dere meldte på <b>{n}</b>. Hønsehuset vårt er fullt denne sesongen, så vi kan dessverre ikke ta imot ham akkurat nå.",no2:"Vi har tatt vare på opplysningene hans og tar kontakt så snart det blir ledig plass.",
+love:"Kjærlig hilsen fra gården,",ctk:"Dyrepasser, {f}",and:"og",
+notReadyH:"Denne siden er ikke klar ennå",notReadyP:"Den dukker opp når gården har godkjent hanen.",
+hi:"Hei {k}!",newsFrom:"Nytt fra {n}",kidIntro:"{n} er trygg og glad på {f} i {p}. Dyrepasseren {c} skriver her hver gang det er nyheter.",
+dBreed:"Rase",dTemper:"Personlighet",dArr:"Kom til gården",dNow:"Nå",settling:"Bor på {f} mens han venter på en familie",rooster:"Hane",flockH:"Flokken til {n}",flockP:"Dette er hanene {n} bor sammen med på {f}. De spiser, utforsker og tar sandbad sammen hver dag.",flockYou:"Dette er {n}",replyFrom:"Svar fra {c}",waitReply:"{c} svarer snart",
+newsH:"Nytt fra gården",fromK:"fra {c}",noNews:"{n} er travelt opptatt med å utforske det nye hjemmet sitt. {c} legger ut den første nyheten veldig snart!",
+lettersTo:"Brev til {n}",noLetters:"Ingen brev ennå. Bli den første!",writeN:"Skriv et brev til {n}",
+lwP:"Spør hvordan han har det, eller fortell ham at du fortsatt bryr deg. Brevet ditt går rett til gården hans, dyrepasseren leser det for ham ved kveldsfôringen og skriver tilbake med nyheter.",
+lTo:"Hvilken hane er brevet til?",lToPh:"Navnet på hanen din",lMsg:"Brevet ditt",lMsgPh:"Kjære hane, jeg håper du liker deg på gården. Jeg savner deg!",lSend:"Send brevet mitt",wallH:"På låveveggen",
+emptyWall:"Ingen brev på veggen ennå. Ditt kan bli det første!",readOut:"Lest høyt ved kveldsfôringen · {d}",loveFrom:"Hilsen {f}",
+sentMsg:"Brevet ditt er på vei, {f}! {c} leser det for {t} ved kveldsfôringen og skriver tilbake med nyheter om ham.",theCaretaker:"Dyrepasseren",
+ftOffice:"Gårdskontoret",sfP:"Bare for voksne. Gå gjennom påmeldinger, godkjenn eller avslå dem, og legg ut nyheter som barna ser på hanesidene sine. Denne siden står ikke i menyen.",
+sfNote:"Alt her lagres trygt på kontoen din.",
+sfNone:"Ingen påmeldinger ennå. Nye påmeldinger dukker opp her.",lettersH:"Brev som venter på svar",noPending:"Ingen brev venter. Alle barna har fått svar.",replyAs:"Svar som {c}",sendReply:"Send svar",sugg:"Forslag til svar, endre som du vil",appsH:"Påmeldinger",from:"Fra",children:"Barn",noneAdded:"ingen lagt til",
+markRev:"Sett til vurdering",accept:"Godkjenn",decline:"Avslå",undo:"Angre avgjørelse",del:"Slett",sure:"Trykk igjen for å slette",
+homePh:"Merk som adoptert, f.eks. Adoptert av en familie med 6 høner på en gård ved et vann",save:"Lagre",newsPh:"Nyhet til barna, f.eks. Han har funnet den solrikeste plassen på enga.",post:"Legg ut nyhet",
+ft1:"Redningsgårder for haner i Norge, Canada, USA, Italia og Spania",qH:"Dette sier familiene",q1:"Jeg skrev til Pepper, og bonden skrev tilbake! Han fant epler under et tre og delte dem med vennene sine. Jeg er glad for at han har det fint.",q1b:"Emma, 7 år",q2:"Vi klekket fire haner og hadde bare plass til én. Happy Roost gjorde det så mye lettere å forklare, og barna elsker å få nyheter om dem.",q2b:"En forelder i Sunnfjord",qNote:"Eksempelsitater. Bytt dem ut med ekte ord fra familier som bruker Happy Roost.",
+tagline:"Haneredning for familier",ftParents:"For foreldre",signinH:"Logg inn for voksne",signinP:"Skriv inn e-posten din, så sender vi deg en innloggingslenke. Du trenger ikke passord.",sendLink:"Send innloggingslenke",linkSent:"Sjekk e-posten din og klikk på lenken for å logge inn.",signin:"Logg inn for voksne",signout:"Logg ut",
+needSignin:"Logg inn først. Bare voksne kan melde på haner og bruke Gårdskontoret.",goSignin:"Logg inn",myNone:"Du har ikke meldt på noen haner ennå.",kidLinkH:"Private hanesider for barna",kidLinkP:"Åpne en lenke på barnets enhet, eller lagre den som bokmerke. Alle som har lenken kan se siden, så del den bare med familien.",copy:"Kopier",copied:"Kopiert!",
+letterNeed:"For å skrive til hanen din, åpne din egen haneside. En voksen finner lenken under Mine haner.",letterNone:"Når en hane er godkjent, kan du skrive til ham her.",err:"Noe gikk galt. Prøv igjen.",saving:"Lagrer …",apRead:"Les gjerne notatet for foreldre først.",
+pH:"Til foreldre",
+pCallout:"Happy Roost er på liksom. Gårdene, dyrepasserne, hanene og brevene er en fantasifortelling, som nissens verksted, for å hjelpe barn å ha det godt når en hane forlater familieflokken.",
+pH1:"Hvorfor dette finnes",pP1:"Mange familier som har høner ender opp med flere haner enn flokken tåler. Barn blir ofte veldig glade i dem, og det kan være vanskelig å forklare hvor en hane har blitt av. Happy Roost gir dere en mild og glad fortelling: han dro til en redningsgård, han har hanevenner, han venter på en ny familie, og dere kan fortsatt skrive til ham.",
+pH2:"Dette bør du vite",
+pL1:"Det finnes ingen ekte Happy Roost-gårder. Ingen henter, tar vare på eller omplasserer haner gjennom denne siden.",
+pL2:"Gårdene, dyrepasserne og hanene er oppdiktet. Bildene er KI-genererte, ikke ekte dyr eller steder.",
+pL3:"Brevene sendes ikke noe sted. Du som voksen skriver svarene fra dyrepasseren på Gårdskontoret.",
+pL4:"Hva som faktisk skjer med hanen din, er familiens valg og ditt ansvar.",
+pL5:"Sitatene på forsiden er eksempler, ikke ekte anmeldelser.",
+pH3:"Slik bruker du siden",
+pS1:"Meld på hanen din og legg til navnene på barna.",
+pS2:"Åpne Gårdskontoret (lenken nederst på hver side) og godkjenn påmeldingen. Barnas hanesider dukker opp med en gang.",
+pS3:"Vis barna siden deres. De kan se hanen sin sammen med flokken og skrive til ham.",
+pS4:"Ta en tur innom Gårdskontoret av og til for å svare på brev og legge ut nyheter. Et vennlig svar er skrevet for deg, og du kan endre det.",
+pH4:"Opplysningene dine",pP4:"Du logger inn med e-posten din, og påmeldinger, brev og svar lagres trygt på din egen konto, så de er der hver gang du kommer tilbake, på alle enheter. Andre familier kan ikke se dem. Hver haneside for barna har sin egen private lenke. Vi teller anonyme sidebesøk for å forbedre siden, men lagrer aldri navn eller e-post sammen med dem. Ikke skriv noe sensitivt i skjemaene; fornavn holder.",
+pBtn:"Jeg forstår, meld på en hane",ft2:"Gårdsbesøk kun etter avtale",
+countries:{NO:"Norge",CA:"Canada",US:"USA",IT:"Italia",ES:"Spania"},
+places:{NO:"Sunnfjord, Norge",CA:"Newfoundland, Canada",US:"Vermont, USA",IT:"Toscana, Italia",ES:"Andalucía, Spania"},
+blurbs:{NO:"Et rødt våningshus med torvtak i lia over fjorden. Hanene sover i et lunt tømret hønsehus og tilbringer sommerdagene på enga.",CA:"Et blått våningshus på en gresskledd bakke over en steinete vik ved Atlanterhavet. Hanene galer mot fiskebåtene hver morgen og tar seg en lur i havbrisen.",US:"Et hvitt våningshus og en rød låve i de grønne åsene. Hanene har en stor beitemark med et gjerde som er perfekt å gale fra.",IT:"Et gammelt steinhus blant oliventrær og sypresser. Hanene tar seg en lur i skyggen og ser solnedgangen over de gylne åsene.",ES:"Et hvitt gårdshus dekket av rosa blomster, med et solfylt tun og en olivenlund der hanene elsker å ta sandbad."},
+opt:{"Under 6 months":"Under 6 måneder","6–12 months":"6–12 måneder","1–2 years":"1–2 år","Over 2 years":"Over 2 år",
+"Blue-grey":"Blågrå","White and fluffy":"Hvit og fluffy","Red-brown":"Rødbrun","Black and white stripes":"Svart- og hvitstripete","Golden":"Gyllen","Lots of colours":"Mange farger","All black":"Helt svart","Black and copper":"Svart og kobber","Splash white and grey":"Hvit med grå flekker","Cream and barred":"Krem og stripete","French Copper Marans":"Fransk kobbermarans",
+"Calm and friendly":"Rolig og vennlig","Shy":"Sjenert","Bossy but kind":"Sjefete, men snill","Full of energy":"Full av energi","Very loud":"Veldig høylytt",
+"Too many roosters in the flock":"For mange haner i flokken","Squabbling with another rooster":"Krangler med en annen hane","Too rough with the hens":"For hardhendt med hønene","Crowing and the neighbours":"Galing og naboer","Moving house":"Flytting","Other":"Annet",
+"Icelandic":"Islandshøns"}
+}};
+const OPTS={age:["Under 6 months","6–12 months","1–2 years","Over 2 years"],look:["Blue-grey","White and fluffy","Red-brown","Black and white stripes","Golden","Lots of colours","All black","Black and copper","Splash white and grey","Cream and barred"],temper:["Calm and friendly","Shy","Bossy but kind","Full of energy","Very loud"],reason:["Too many roosters in the flock","Squabbling with another rooster","Too rough with the hens","Crowing and the neighbours","Moving house","Other"]};
+const FARMS={NO:{name:"Fjordly Farm",img:"img/norway.jpg",keeper:"Ingrid"},CA:{name:"Puffin Cove Farm",img:"img/newfoundland.jpg",keeper:"Maggie"},US:{name:"Green Hill Farm",img:"img/usa.jpg",keeper:"Sam"},IT:{name:"Fattoria del Sole",img:"img/italy.jpg",keeper:"Lucia"},ES:{name:"Cortijo Los Olivos",img:"img/spain.jpg",keeper:"Carmen"}};
+const LOOKS={"Blue-grey":"img/r-blue.jpg","White and fluffy":"img/r-brahma.jpg","Red-brown":"img/r-red.jpg","Black and white stripes":"img/r-barred.jpg","Golden":"img/r-buff.jpg","Lots of colours":"img/r-iceland.jpg","All black":"img/r-australorp.jpg","Black and copper":"img/r-marans.jpg","Splash white and grey":"img/r-splash.jpg","Cream and barred":"img/r-legbar.jpg"};
+const MATES={
+ NO:[["Bjørn","img/r-red.jpg"],["Frost","img/r-brahma.jpg"],["Tufsen","img/r-barred.jpg"],["Solan","img/r-buff.jpg"]],
+ CA:[["Captain","img/r-barred.jpg"],["Puffin","img/r-iceland.jpg"],["Biscuit","img/r-buff.jpg"],["Skipper","img/r-blue.jpg"]],
+ US:[["Rusty","img/r-iceland.jpg"],["Maple","img/r-buff.jpg"],["Clover","img/r-blue.jpg"],["Dusty","img/r-barred.jpg"]],
+ IT:[["Bruno","img/r-red.jpg"],["Gelato","img/r-brahma.jpg"],["Paolo","img/r-iceland.jpg"],["Oliva","img/r-blue.jpg"]],
+ ES:[["Paco","img/r-red.jpg"],["Churro","img/r-buff.jpg"],["Nube","img/r-brahma.jpg"],["Rayo","img/r-barred.jpg"]]};
+const TRAITS={en:["Best friend","Loves dust baths","First to breakfast","Napping champion","Bug hunter","Loudest crow"],no:["Bestevenn","Elsker sandbad","Først til frokost","Mester i å ta en lur","Insektjeger","Galer høyest"]};
+const ACTS={en:["Today he found a big juicy worm and shared it with his friends.","This morning he crowed from the top of the fence post.","He spent the afternoon dust-bathing in the sunniest spot in the yard.","He ate all his corn and then took a long nap in the sun.","He and his best friend spent the day exploring the meadow."],no:["I dag fant han en stor, saftig meitemark og delte den med vennene sine.","I morges galte han fra toppen av gjerdestolpen.","Han tilbrakte ettermiddagen med sandbad på den solrikeste plassen på tunet.","Han spiste opp all maisen og tok en lang lur i sola.","Han og bestevennen hans brukte dagen på å utforske enga."]};
+const SAMPLE=[
+ {id:"ex1",sample:1,ref:"HR-2026-0118",rooster:"Kaptein Blå",breed:"Silverudd Blue",age:"1–2 years",look:"Blue-grey",temper:"Calm and friendly",country:"NO",status:"approved",decided:"2026-10-14",arrival:"2026-10-18",home:{en:"Adopted by a family with 7 hens on a farm by a lake",no:"Adoptert av en familie med 7 høner på en gård ved et vann"},updates:[{date:"2026-12-02",text:{en:"Kaptein Blå has taken charge of his new flock. He keeps a close eye on the hens when they go out to look for worms.",no:"Kaptein Blå har tatt ansvar for den nye flokken sin. Han passer godt på hønene når de går ut for å lete etter mark."}}],kids:[]},
+ {id:"ex2",sample:1,ref:"HR-2026-0126",rooster:"Snowball",breed:"Brahma",age:"6–12 months",look:"White and fluffy",temper:"Bossy but kind",country:"CA",status:"approved",decided:"2026-11-03",arrival:"2026-11-07",updates:[{date:"2026-11-28",text:{en:"Snowball loves watching the fishing boats come into the cove. His fluffy feathered feet keep him nice and warm in the sea breeze.",no:"Snowball elsker å se fiskebåtene komme inn i vika. De fluffy fjærføttene hans holder ham god og varm i havbrisen."}}],kids:[]},
+ {id:"ex3",sample:1,ref:"HR-2026-0129",rooster:"Big Red",breed:"Rhode Island Red",age:"1–2 years",look:"Red-brown",temper:"Very loud",country:"US",status:"approved",decided:"2026-11-10",arrival:"2026-11-13",home:{en:"Adopted by a family with 9 hens on a dairy farm",no:"Adoptert av en familie med 9 høner på en melkegård"},updates:[{date:"2026-12-04",text:{en:"Big Red crows from the top of the fence post every morning. The cows have got used to it!",no:"Big Red galer fra toppen av gjerdestolpen hver morgen. Kyrne har blitt vant til det!"}}],kids:[]},
+ {id:"ex4",sample:1,ref:"HR-2026-0133",rooster:"Pepper",breed:"Barred Rock",age:"6–12 months",look:"Black and white stripes",temper:"Shy",country:"IT",status:"approved",decided:"2026-11-18",arrival:"2026-11-21",updates:[{date:"2026-12-06",text:{en:"Pepper found the fallen apples under the old tree. He shares them with the hens, which is very polite.",no:"Pepper fant eplene som hadde falt ned under det gamle treet. Han deler dem med hønene, og det er veldig høflig."}}],kids:[]},
+ {id:"ex5",sample:1,ref:"HR-2026-0136",rooster:"Sunny",breed:"Buff Orpington",age:"Over 2 years",look:"Golden",temper:"Calm and friendly",country:"ES",status:"approved",decided:"2026-11-25",arrival:"2026-11-28",updates:[],kids:[]},
+ {id:"ex6",sample:1,ref:"HR-2026-0139",rooster:"Rúni",breed:"Icelandic",age:"Under 6 months",look:"Lots of colours",temper:"Full of energy",country:"NO",status:"approved",decided:"2026-12-01",arrival:"2026-12-04",updates:[{date:"2026-12-09",text:{en:"Rúni climbed the tallest rock in the meadow and stayed there until dinner. Ingrid thinks he likes the view of the fjord.",no:"Rúni klatret opp på den høyeste steinen på enga og ble der til middag. Ingrid tror han liker utsikten over fjorden."}}],kids:[]},
+ {id:"ex7",sample:1,ref:"HR-2026-0142",rooster:"Midnight",breed:"Australorp",age:"1–2 years",look:"All black",photo:"img/r-australorp.jpg",temper:"Calm and friendly",country:"CA",status:"approved",decided:"2026-12-02",arrival:"2026-12-05",updates:[{date:"2026-12-10",text:{en:"Midnight's black feathers shine green in the sunshine. He likes to stand on the hill and watch the waves in the cove.",no:"De svarte fjærene til Midnight skinner grønt i sola. Han liker å stå på bakken og se på bølgene i vika."}}],kids:[]},
+ {id:"ex8",sample:1,ref:"HR-2026-0144",rooster:"Custard",breed:"Cream Legbar",age:"6–12 months",look:"Cream and barred",photo:"img/r-legbar.jpg",temper:"Full of energy",country:"US",status:"approved",decided:"2026-12-03",arrival:"2026-12-06",updates:[{date:"2026-12-09",text:{en:"Custard's little crest bounces when he runs. He's the fastest rooster on the farm at breakfast time!",no:"Den lille toppen til Custard hopper når han løper. Han er den raskeste hanen på gården når det er frokost!"}}],kids:[]},
+ {id:"ex9",sample:1,ref:"HR-2026-0147",rooster:"Pierre",breed:"French Copper Marans",age:"1–2 years",look:"Black and copper",photo:"img/r-marans.jpg",temper:"Bossy but kind",country:"IT",status:"approved",decided:"2026-11-28",arrival:"2026-12-01",home:{en:"Adopted by a family with 5 hens and a big vegetable garden",no:"Adoptert av en familie med 5 høner og en stor kjøkkenhage"},updates:[{date:"2026-12-08",text:{en:"Pierre has been adopted! His new family says he walks around the garden like he owns it.",no:"Pierre er adoptert! Den nye familien hans sier at han spankulerer rundt i hagen som om han eier den."}}],kids:[]},
+ {id:"ex10",sample:1,ref:"HR-2026-0149",rooster:"Frosti",breed:"Splash Silverudd",age:"Under 6 months",look:"Splash white and grey",photo:"img/r-splash.jpg",temper:"Shy",country:"NO",status:"approved",decided:"2026-12-04",arrival:"2026-12-07",updates:[{date:"2026-12-10",text:{en:"Frosti was shy at first, but now he follows Bjørn everywhere. They nap side by side in the hay.",no:"Frosti var sjenert i starten, men nå følger han Bjørn overalt. De sover side om side i høyet."}}],kids:[]},
+ {id:"ex11",sample:1,ref:"HR-2026-0151",rooster:"Onyx",breed:"Ayam Cemani",age:"Over 2 years",look:"All black",photo:"img/r-cemani.jpg",temper:"Calm and friendly",country:"ES",status:"approved",decided:"2026-11-30",arrival:"2026-12-03",updates:[{date:"2026-12-07",text:{en:"Onyx is black from his comb to his toes. He loves sitting in the shade under the pink flowers in the courtyard.",no:"Onyx er svart fra kammen til tærne. Han elsker å sitte i skyggen under de rosa blomstene på tunet."}}],kids:[]}
+];
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const lget=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const lset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const $=id=>document.getElementById(id);
+let lang=lget("hr-lang","en")==="no"?"no":"en";
+const t=(k,v={})=>String(T[lang][k]??T.en[k]??k).replace(/\{(\w)\}/g,(_,x)=>v[x]??"");
+const L=x=>x&&typeof x==="object"?(x[lang]||x.en):(x||"");
+const o=s=>(lang==="no"&&T.no.opt[s])||s||"";
+const fd=s=>{if(!s)return"";const[y,m,d]=String(s).slice(0,10).split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(lang==="no"?"nb-NO":"en-GB",{day:"numeric",month:"long",year:"numeric"})};
+const FK=k=>({...FARMS[k],country:T[lang].countries[k],place:T[lang].places[k],blurb:T[lang].blurbs[k]});
+const F=r=>FK(FARMS[r.country]?r.country:"NO");
+const photo=r=>r.photo||LOOKS[r.look]||"img/r-red.jpg";
+const chip=s=>s==="approved"?`<span class="chip green">${t("accepted")}</span>`:s==="declined"?`<span class="chip red">${t("declined")}</span>`:s==="review"?`<span class="chip">${t("reviewing")}</span>`:`<span class="chip">${t("received")}</span>`;
+const list=a=>a.length>1?a.slice(0,-1).join(", ")+" "+t("and")+" "+a.at(-1):a[0]||"";
+
+/* ---------- backend ---------- */
+const CFG=window.HAPPY_ROOST||{};
+const SB=(window.supabase&&CFG.supabaseUrl&&CFG.supabaseAnonKey)?window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseAnonKey):null;
+let session=null,apps=[],letters=[],loaded=false;
+const SESSION=(()=>{let v=null;try{v=sessionStorage.getItem("hr-s")}catch(e){}if(!v){v=Math.random().toString(36).slice(2,12);try{sessionStorage.setItem("hr-s",v)}catch(e){}}return v})();
+function track(name){if(!SB)return;const h=(location.hash.slice(1)||"home").split("-")[0];SB.from("events").insert({name,path:h.slice(0,40),lang,session:SESSION}).then(()=>{},()=>{})}
+const toApp=r=>({id:r.id,ref:r.ref,parent:r.parent_name,country:r.country,rooster:r.rooster,breed:r.breed,age:r.age,look:r.look,temper:r.temper,reason:r.reason,notes:r.notes,photo:r.photo,status:r.status,submitted:r.submitted,decided:r.decided,arrival:r.arrival,home:r.home,
+ kids:(r.kids||[]).sort((a,b)=>a.created_at.localeCompare(b.created_at)).map(k=>({id:k.id,name:k.name,token:k.token})),
+ updates:(r.updates||[]).sort((a,b)=>a.created_at.localeCompare(b.created_at)).map(u=>({date:u.created_at,text:u.text}))});
+const toLetter=l=>({id:l.id,rid:l.rooster_id,from:l.from_name,msg:l.msg,date:l.created_at,reply:l.reply?{text:l.reply,date:l.reply_at}:null});
+async function refresh(){
+ if(!SB||!session){apps=[];letters=[];loaded=true;return}
+ const [r,l]=await Promise.all([SB.from("roosters").select("*,kids(*),updates(*)").order("created_at",{ascending:false}),SB.from("letters").select("*").order("created_at")]);
+ if(r.error||l.error)throw r.error||l.error;
+ apps=r.data.map(toApp);letters=l.data.map(toLetter);loaded=true;
+}
+const mine=()=>apps;
+const all=()=>[...apps,...SAMPLE];
+const roosterName=id=>{const r=all().find(x=>x.id===id);return r?r.rooster:""};
+
+/* ---------- static text + language ---------- */
+function renderStatic(){
+ document.documentElement.lang=lang==="no"?"nb":"en";
+ document.querySelectorAll("[data-i]").forEach(e=>e.innerHTML=t(e.dataset.i));
+ document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=t(e.dataset.ph));
+ document.querySelectorAll("[data-opts]").forEach(s=>{const v=s.value;s.innerHTML=OPTS[s.dataset.opts].map(x=>`<option value="${esc(x)}">${esc(o(x))}</option>`).join("");if(v)s.value=v});
+ const c=$("fCountry"),cv=c.value;c.innerHTML=Object.keys(FARMS).map(k=>`<option value="${k}">${T[lang].countries[k]}</option>`).join("");if(cv)c.value=cv;
+ hint();
+ document.querySelectorAll(".kidrow label").forEach(l=>l.textContent=t("kidName"));
+ document.querySelectorAll(".kidname").forEach(i=>i.placeholder=t("kidPh"));
+ $("flags").innerHTML=Object.keys(FARMS).map(k=>`<span>${T[lang].countries[k]}</span>`).join("");
+ $("farmCards").innerHTML=Object.keys(FARMS).map(k=>{const f=FK(k);return `<a class="fcard" href="#farms"><img src="${f.img}" alt="${f.name}" loading="lazy"><div><b>${f.name}</b><span>${f.place}</span></div></a>`}).join("");
+ $("farmList").innerHTML=Object.keys(FARMS).map(k=>{const f=FK(k);return `<div class="farm"><img src="${f.img}" alt="${f.name}, ${f.place}" loading="lazy"><div><p class="where">${f.place}</p><h3 style="font-size:30px">${f.name}</h3><p>${f.blurb}</p><p class="muted">${t("keeper")}: <b>${f.keeper}</b></p></div></div>`}).join("");
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===lang)));
+ $("authLink").textContent=session?t("signout"):t("signin");
+ document.title=lang==="no"?"Happy Roost · Redningsgård for haner":"Happy Roost Rooster Rescue";
+}
+function hint(){const f=FK($("fCountry").value||"NO");$("farmHint").textContent=t("farmHint",{f:f.name,p:f.place})}
+$("fCountry").addEventListener("change",hint);
+document.querySelector(".lang").addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b||b.dataset.l===lang)return;
+ lang=b.dataset.l;lset("hr-lang",lang);renderStatic();show(false);if(lastConfirm)confirmBox(lastConfirm);$("sent").innerHTML="";track("lang_"+lang);
+});
+$("authLink").addEventListener("click",async e=>{if(session&&SB){e.preventDefault();await SB.auth.signOut();location.hash="#home"}});
+
+/* ---------- routing ---------- */
+const GATED=["apply","status","staff"];
+function gate(el){el.innerHTML=`<section><div class="wrap"><div class="signbox"><p style="font-weight:800">${t("needSignin")}</p><a class="btn" href="#signin">${t("goSignin")}</a></div></div></section>`}
+let lastRoute="";
+function show(scroll=true){
+ let h=location.hash.slice(1)||"home",id=null,kid=null;
+ if(h.startsWith("r-")){id=h.slice(2);h="profile"}
+ if(h.startsWith("kid-")){kid=h.slice(4);h="profile"}
+ if(!document.querySelector(`[data-view="${h}"]`))h="home";
+ document.querySelectorAll("[data-view]").forEach(m=>m.classList.toggle("on",m.dataset.view===h));
+ document.querySelectorAll(".menu a").forEach(a=>a.classList.toggle("cur",a.getAttribute("href")==="#"+h&&!a.classList.contains("cta")));
+ const gated=GATED.includes(h)&&!session;
+ $("gate").hidden=!gated;if(gated){document.querySelector(`[data-view="${h}"]`).classList.remove("on");gate($("gate"))}
+ if(!gated){
+  if(h==="roosters")board();
+  if(h==="profile")kid?kidPage(kid):profile(id);
+  if(h==="staff")staff();
+  if(h==="status")myRoosters();
+ }
+ if(h==="letters")wall();
+ if(scroll)window.scrollTo(0,0);
+ const route=h+(kid?"kid":"");if(route!==lastRoute){lastRoute=route;track("view")}
+}
+addEventListener("hashchange",()=>show());
+
+/* ---------- roosters board ---------- */
+function board(){
+ $("board").innerHTML=all().filter(r=>r.status==="approved").map(r=>{const f=F(r);return `<a class="rc" href="#r-${esc(r.id)}"><img src="${esc(photo(r))}" alt="${esc(r.rooster)}" loading="lazy"><div><h3>${esc(r.rooster)}</h3><p class="muted" style="margin:2px 0 10px">${esc(o(r.breed)||t("rooster"))} · ${esc(f.name)}, ${esc(f.country)}</p>${L(r.home)?`<span class="chip green">${t("adopted")}</span>`:`<span class="chip">${t("waiting")}</span>`}</div></a>`}).join("");
+}
+
+/* ---------- approval letter + my roosters ---------- */
+function letter(r){
+ const f=F(r),n=esc(r.rooster),ok=r.status==="approved";
+ const names=list((r.kids||[]).map(k=>esc(k.name)).filter(Boolean));
+ return `<div class="letterhead"><div class="lh"><img src="${f.img}" alt=""><div><b>${f.name}</b><small>${t("lhSub")} · ${f.place}<br>${esc(fd(r.decided))} · Ref. ${esc(r.ref)}</small></div></div>
+ <p>${t("dear",{p:esc(r.parent||t("family"))})}</p>
+ ${ok?`<div class="stamp">${t("stampOK")}</div><p>${t("ok1",{n,f:f.name})}</p><p>${t("ok2",{n,d:esc(fd(r.arrival))})}</p><p>${names?t("okKids",{k:names,n}):t("okNoKids",{n})}</p>`
+ :`<div class="stamp no">${t("stampNo")}</div><p>${t("no1",{n})}</p><p>${t("no2")}</p>`}
+ <p>${t("love")}</p><p class="sign">${f.keeper}</p><p class="tiny" style="color:#6b5d4f">${t("ctk",{f:f.name})}</p></div>`;
+}
+const kidUrl=k=>location.origin+location.pathname+"#kid-"+k.token;
+function myRoosters(){
+ if(!loaded){$("statusOut").innerHTML=`<p class="muted">${t("saving")}</p>`;return}
+ if(!apps.length){$("statusOut").innerHTML=`<p class="lead">${t("myNone")}</p><a class="btn" href="#apply">${t("nApply")}</a>`;return}
+ $("statusOut").innerHTML=apps.map(r=>{const s=r.status,f=F(r);
+  const steps=[[t("received"),"done"],[t("reviewing"),s!=="received"?"done":""],[s==="declined"?t("declined"):t("accepted"),s==="approved"?"done":s==="declined"?"bad":""]];
+  return `<div class="mine"><h3 style="font-size:30px">${esc(r.rooster)} <span class="tiny">${esc(r.ref)}</span></h3><p class="muted" style="margin:0">${esc(f.name)}, ${esc(f.place)} · ${esc(t("sent",{d:fd(r.submitted)}))}</p>
+  <div class="track">${steps.map(([x,c])=>`<span class="${c}">${x}</span>`).join("")}</div>
+  ${s==="approved"||s==="declined"?letter(r):`<p>${t(s==="review"?"inReview":"inQueue")}</p>`}
+  ${s==="approved"?`<div class="passes"><h3>${t("kidLinkH")}</h3><p class="muted" style="margin:0">${t("kidLinkP")}</p>${(r.kids||[]).map(k=>`<div class="pass"><span><b>${esc(t("kidPass",{k:k.name}))}</b><br><span style="font-size:14px">${esc(t("kidPassSub",{n:r.rooster}))}</span></span><a class="btn sm" href="#kid-${esc(k.token)}">${t("open")}</a><div class="kidlink" style="width:100%"><input readonly value="${esc(kidUrl(k))}" aria-label="Link"><button class="btn sm ghost" type="button" data-copy="${esc(kidUrl(k))}">${t("copy")}</button></div></div>`).join("")}<p><a class="btn ghost" href="#r-${esc(r.id)}">${esc(t("seePage",{n:r.rooster}))}</a></p></div>`:""}</div>`}).join("");
+}
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=t("copied")}catch(err){const i=b.previousElementSibling;if(i){i.select()}}});
+
+/* ---------- rooster pages ---------- */
+function paperHTML(l,keeper,to){return `<div class="paper"><p><b>${esc(t("dear",{p:to}))}</b></p><p>${esc(l.msg)}</p><p>${esc(t("loveFrom",{f:l.from}))}</p><span class="tiny">${esc(t("readOut",{d:fd(l.date)}))}</span>${l.reply?`<div class="reply"><b>${esc(t("replyFrom",{c:keeper}))} · ${esc(fd(l.reply.date))}</b>${esc(l.reply.text)}</div>`:`<div class="tiny" style="margin-top:8px">${esc(t("waitReply",{c:keeper}))}</div>`}</div>`}
+function flockOf(r){const k=FARMS[r.country]?r.country:"NO";const others=all().filter(x=>x.id!==r.id&&x.status==="approved"&&(FARMS[x.country]?x.country:"NO")===k&&!L(x.home)).map(x=>[x.rooster,photo(x)]);return [...others,...MATES[k]].slice(0,7)}
+function pageHTML(r,ups,ls,child,form){
+ const f=F(r),n=esc(r.rooster);
+ return `<div class="kidhead"><div class="wrap"><div>
+ ${child?`<p style="font-weight:800;margin:0 0 6px">${esc(t("hi",{k:child.name}))}</p><h1>${t("newsFrom",{n})}</h1><p style="font-size:19px">${t("kidIntro",{n,f:f.name,p:f.place,c:f.keeper})}</p>`
+ :`<p style="font-weight:800;margin:0 0 6px">${f.name} · ${f.place}</p><h1>${n}</h1>`}
+ <dl><dt>${t("dBreed")}</dt><dd>${esc(o(r.breed)||t("rooster"))}</dd><dt>${t("dTemper")}</dt><dd>${esc(o(r.temper))}</dd><dt>${t("dArr")}</dt><dd>${esc(fd(r.arrival))}</dd><dt>${t("dNow")}</dt><dd>${esc(L(r.home)||t("settling",{f:f.name}))}</dd></dl>
+ </div><img src="${esc(photo(r))}" alt="${n}"></div></div>
+ <section><div class="wrap"><h2>${t("flockH",{n})}</h2><p class="lead">${t("flockP",{n,f:f.name})}</p>
+ <div class="flock"><div class="mate me"><img src="${esc(photo(r))}" alt="${n}"><div><b>${n}</b><span>${t("flockYou",{n})}</span></div></div>${flockOf(r).map((m,i)=>`<div class="mate"><img src="${esc(m[1])}" alt="${esc(m[0])}" loading="lazy"><div><b>${esc(m[0])}</b><span>${TRAITS[lang][i%TRAITS[lang].length]}</span></div></div>`).join("")}</div></div></section>
+ <section style="padding-top:0"><div class="wrap pc"><div>
+ <h2>${t("newsH")}</h2>${ups.length?ups.slice().reverse().map(u=>`<div class="news"><b>${esc(fd(u.date))} · ${t("fromK",{c:f.keeper})}</b>${esc(L(u.text))}</div>`).join(""):`<div class="news">${t("noNews",{n,c:f.keeper})}</div>`}
+ <h2 style="margin-top:36px">${t("lettersTo",{n})}</h2>${ls.length?`<div class="wall" style="margin-top:20px">${ls.slice().reverse().map(l=>paperHTML(l,f.keeper,r.rooster)).join("")}</div>`:`<p class="muted">${t("noLetters")}</p>`}
+ ${form}
+ </div><div class="farmmini"><img src="${f.img}" alt="${f.name}"><div><h3>${f.name}</h3><p style="margin:0" class="muted">${f.blurb}</p></div></div></div></section>`;
+}
+function letterFormHTML(n,from){return `<form id="pageLetter" class="lw" style="display:grid;gap:12px;margin-top:26px;background:var(--card);border:3px solid #14324a;padding:22px"><h3>${t("writeN",{n:esc(n)})}</h3><div><label for="plFrom">${t("fParent")}</label><input id="plFrom" required value="${esc(from||"")}"></div><div><label for="plMsg">${t("lMsg")}</label><textarea id="plMsg" rows="5" required placeholder="${esc(t("lMsgPh"))}"></textarea></div><button class="btn" type="submit">${t("lSend")}</button><div id="plSent" role="status"></div></form>`}
+function profile(id){
+ const r=all().find(x=>x.id===id);
+ if(!r||r.status!=="approved"){$("profileOut").innerHTML=`<section><div class="wrap"><h2>${t("notReadyH")}</h2><p class="lead">${t("notReadyP")}</p><a class="btn" href="#roosters">${t("nRoosters")}</a></div></section>`;return}
+ const ls=r.sample?[]:letters.filter(l=>l.rid===r.id);
+ $("profileOut").innerHTML=pageHTML(r,r.updates||[],ls,null,r.sample?"":letterFormHTML(r.rooster,""));
+ bindPageLetter(async(from,msg)=>{const{error}=await SB.from("letters").insert({rooster_id:r.id,owner:session.user.id,from_name:from,msg});if(error)throw error;await refresh();profile(id)},r);
+}
+async function kidPage(token){
+ $("profileOut").innerHTML=`<section><div class="wrap"><p class="muted">…</p></div></section>`;
+ let data=null;
+ if(SB){const{data:d,error}=await SB.rpc("kid_page",{p_token:token});if(!error)data=d}
+ if(!data){$("profileOut").innerHTML=`<section><div class="wrap"><h2>${t("notReadyH")}</h2><p class="lead">${t("notReadyP")}</p></div></section>`;return}
+ lset("hr-kid",token);
+ const r={...data.rooster,status:"approved"};
+ const ls=(data.letters||[]).map(l=>({from:l.from,msg:l.msg,date:l.date,reply:l.reply?{text:l.reply,date:l.reply_at}:null}));
+ $("profileOut").innerHTML=pageHTML(r,data.updates||[],ls,data.kid,letterFormHTML(r.rooster,data.kid.name));
+ bindPageLetter(async(from,msg)=>{const{data:ok,error}=await SB.rpc("kid_send_letter",{p_token:token,p_from:from,p_msg:msg});if(error||!ok)throw error||new Error("no");await kidPage(token)},r);
+}
+function bindPageLetter(send,r){
+ const f=$("pageLetter");if(!f)return;
+ f.addEventListener("submit",async e=>{e.preventDefault();const from=$("plFrom").value.trim(),msg=$("plMsg").value.trim();if(!from||!msg)return;
+  const b=f.querySelector("button");b.disabled=true;
+  try{await send(from,msg);track("letter_sent");const s=$("plSent");if(s)s.innerHTML=`<div class="sent">${esc(t("sentMsg",{f:from,c:F(r).keeper,t:r.rooster}))}</div>`;$("pageLetter")?.scrollIntoView({block:"center"})}
+  catch(err){b.disabled=false;alertBox(f)}});
+}
+function alertBox(el){const d=document.createElement("p");d.className="sent";d.style.background="#fbd9d3";d.style.color="#8a2216";d.textContent=t("err");el.appendChild(d)}
+
+/* ---------- apply ---------- */
+function kidRow(v=""){const d=document.createElement("div");d.className="kidrow";d.innerHTML=`<div><label>${t("kidName")}</label><input class="kidname" value="${esc(v)}" placeholder="${esc(t("kidPh"))}"></div><button type="button" class="x" aria-label="Remove">×</button>`;d.querySelector(".x").onclick=()=>{if(document.querySelectorAll(".kidrow").length>1)d.remove()};$("kids").appendChild(d)}
+kidRow();$("addKid").onclick=()=>kidRow();
+let ph="";
+$("fPhoto").addEventListener("change",e=>{
+ const f=e.target.files[0];ph="";if(!f)return;
+ const img=new Image(),url=URL.createObjectURL(f);
+ img.onload=()=>{const c=document.createElement("canvas"),s=Math.min(1,420/Math.max(img.width,img.height));c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);c.getContext("2d").drawImage(img,0,0,c.width,c.height);ph=c.toDataURL("image/jpeg",.72);URL.revokeObjectURL(url)};
+ img.src=url;
+});
+let lastConfirm=null;
+function confirmBox(r){
+ lastConfirm=r;const f=F(r);
+ $("applyDone").innerHTML=`<div class="confirm"><h3>${esc(t("confH",{n:r.rooster}))}</h3><p>${t("confRef")}</p><p class="ref">${esc(r.ref)}</p><p>${esc(t("confP",{f:f.name,p:f.place}))}</p><p style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#staff">${t("ftOffice")}</a><a class="btn ghost" href="#status">${t("nStatus")}</a><button class="btn ghost" id="again" type="button">${t("again")}</button></p></div>`;
+ $("again").onclick=()=>{$("applyForm").hidden=false;$("applyDone").hidden=true;lastConfirm=null};
+}
+$("applyForm").addEventListener("submit",async e=>{
+ e.preventDefault();if(!session)return;const v=id=>$(id).value.trim();
+ const btn=e.target.querySelector('button[type=submit]');btn.disabled=true;
+ const kids=[...document.querySelectorAll(".kidname")].map(i=>i.value.trim()).filter(Boolean);
+ const row={ref:"HR-"+new Date().getFullYear()+"-"+String(1000+Math.floor(Math.random()*9000)),parent_name:v("fParent"),country:v("fCountry"),rooster:v("fName"),breed:v("fBreed")||null,age:v("fAge"),look:v("fLook"),temper:v("fTemper"),reason:v("fReason"),notes:v("fNotes")||null,photo:ph||null,submitted:iso(new Date())};
+ try{
+  const{data,error}=await SB.from("roosters").insert(row).select().single();if(error)throw error;
+  if(kids.length){const{error:ke}=await SB.from("kids").insert(kids.map(name=>({rooster_id:data.id,name})));if(ke)throw ke}
+  await refresh();track("signup");
+  const c=$("fCountry").value;e.target.reset();$("fCountry").value=c;ph="";$("kids").innerHTML="";kidRow();hint();
+  e.target.hidden=true;$("applyDone").hidden=false;confirmBox(apps.find(a=>a.id===data.id)||toApp(data));window.scrollTo(0,0);
+ }catch(err){alertBox(e.target)}finally{btn.disabled=false}
+});
+
+/* ---------- farm office ---------- */
+const byId=id=>apps.find(x=>x.id===id);
+function suggest(l){const r=byId(l.rid),f=r?F(r):FK("NO"),n=r?r.rooster:"",a=ACTS[lang][Math.floor(Math.random()*ACTS[lang].length)];
+ return lang==="no"?`Kjære ${l.from},\n\nTusen takk for det fine brevet ditt! Jeg leste det for ${n} ved kveldsfôringen, og han blåste seg opp og galte høyt. ${a}\n\n${n} er glad og frisk, og han vet at du fortsatt bryr deg om ham.\n\nKjærlig hilsen ${f.keeper} på ${f.name}`
+ :`Dear ${l.from},\n\nThank you for your lovely letter! I read it to ${n} at the evening feed, and he puffed up his feathers and gave a big crow. ${a}\n\n${n} is happy and healthy, and he knows you still care about him.\n\nLove from ${f.keeper} at ${f.name}`}
+function staff(){
+ if(!loaded){$("staffOut").innerHTML=`<p class="muted">${t("saving")}</p>`;return}
+ const pend=letters.filter(l=>!l.reply);
+ const lp=`<h3>${t("lettersH")}</h3>${pend.length?pend.map(l=>{const r=byId(l.rid),c=r?F(r).keeper:t("theCaretaker");return `<div class="app pend" style="grid-template-columns:minmax(0,1fr)"><div class="paper" style="transform:none"><p><b>${esc(t("dear",{p:r?r.rooster:""}))}</b></p><p>${esc(l.msg)}</p><p>${esc(t("loveFrom",{f:l.from}))}</p></div><div><label for="rp-${esc(l.id)}">${esc(t("replyAs",{c}))} <span class="tiny">(${t("sugg")})</span></label><textarea id="rp-${esc(l.id)}">${esc(suggest(l))}</textarea><div class="acts"><button class="btn sm" data-reply="${esc(l.id)}">${t("sendReply")}</button></div></div></div>`}).join(""):`<p class="muted">${t("noPending")}</p>`}<h3 style="margin-top:30px">${t("appsH")}</h3>`;
+ $("staffOut").innerHTML=lp+(apps.length?apps.map(r=>{const f=F(r);return `<div class="app"><img src="${esc(photo(r))}" alt=""><div><h3>${esc(r.rooster)} <span class="tiny">${esc(r.ref)}</span></h3><p style="margin:0">${chip(r.status)} <span class="tiny">${esc(f.name)}, ${esc(f.country)}</span></p>
+ <p class="muted" style="margin:8px 0 0;font-size:15px">${esc(o(r.breed)||t("rooster"))} · ${esc(o(r.age))} · ${esc(o(r.temper))}<br>${t("from")} ${esc(r.parent)} · ${esc(o(r.reason))}<br>${t("children")}: ${esc((r.kids||[]).map(k=>k.name).join(", ")||t("noneAdded"))}${r.notes?"<br>"+esc(r.notes):""}</p>
+ <div class="acts">${r.status!=="approved"&&r.status!=="declined"?`<button class="btn sm ghost" data-act="review" data-id="${r.id}">${t("markRev")}</button><button class="btn sm" data-act="approve" data-id="${r.id}">${t("accept")}</button><button class="btn sm ghost" data-act="decline" data-id="${r.id}">${t("decline")}</button>`:`<button class="btn sm ghost" data-act="reset" data-id="${r.id}">${t("undo")}</button>`}<button class="btn sm ghost" data-act="delete" data-id="${r.id}">${t("del")}</button></div>
+ ${r.status==="approved"?`<div class="addupd"><input id="h-${r.id}" placeholder="${esc(t("homePh"))}" value="${esc(L(r.home))}"><button class="btn sm ghost" data-act="home" data-id="${r.id}">${t("save")}</button></div><div class="addupd"><input id="u-${r.id}" placeholder="${esc(t("newsPh"))}"><button class="btn sm" data-act="update" data-id="${r.id}">${t("post")}</button></div>`:""}
+ </div></div>`}).join(""):`<p class="muted">${t("sfNone")}</p>`);
+}
+$("staffOut").addEventListener("click",async e=>{
+ const rb=e.target.closest("[data-reply]"),b=e.target.closest("[data-act]");
+ try{
+  if(rb){const txt=$("rp-"+rb.dataset.reply).value.trim();if(!txt)return;rb.disabled=true;
+   const{error}=await SB.from("letters").update({reply:txt,reply_at:new Date().toISOString()}).eq("id",rb.dataset.reply);if(error)throw error;track("reply_sent")}
+  else if(b){const id=b.dataset.id,a=b.dataset.act,R=SB.from("roosters");let q=null;
+   if(a==="review")q=R.update({status:"review"}).eq("id",id);
+   if(a==="approve"){const d=new Date();d.setDate(d.getDate()+2);q=R.update({status:"approved",decided:iso(new Date()),arrival:iso(d)}).eq("id",id)}
+   if(a==="decline")q=R.update({status:"declined",decided:iso(new Date())}).eq("id",id);
+   if(a==="reset")q=R.update({status:"review",decided:null}).eq("id",id);
+   if(a==="delete"){if(!b.dataset.sure){b.dataset.sure=1;b.textContent=t("sure");return}q=R.delete().eq("id",id)}
+   if(a==="home")q=R.update({home:$("h-"+id).value.trim()||null}).eq("id",id);
+   if(a==="update"){const x=$("u-"+id).value.trim();if(!x)return;q=SB.from("updates").insert({rooster_id:id,text:x})}
+   if(!q)return;b.disabled=true;const{error}=await q;if(error)throw error;track("office_"+a)}
+  else return;
+  await refresh();staff();count();
+ }catch(err){alertBox($("staffOut"))}
+});
+
+/* ---------- letters page ---------- */
+function wall(){
+ const ok=mine().filter(r=>r.status==="approved");
+ const kidTok=lget("hr-kid",null);
+ $("letterForm").hidden=!(session&&ok.length);
+ $("letterGate").innerHTML=session?(ok.length?"":`<p class="lead">${t("letterNone")}</p>`):`<p class="lead">${t("letterNeed")}</p>${kidTok?`<a class="btn" href="#kid-${esc(kidTok)}">${t("open")}</a>`:""}`;
+ $("lTo").innerHTML=ok.map(r=>`<option value="${esc(r.id)}">${esc(r.rooster)}</option>`).join("");
+ const vis=session?letters.slice(-12).reverse():[];
+ $("wall").innerHTML=vis.length?vis.map(l=>{const r=byId(l.rid);return paperHTML(l,r?F(r).keeper:t("theCaretaker"),r?r.rooster:"")}).join(""):`<div class="paper"><p>${t("emptyWall")}</p></div>`;
+}
+$("letterForm").addEventListener("submit",async e=>{
+ e.preventDefault();const rid=$("lTo").value,from=$("lFrom").value.trim(),msg=$("lMsg").value.trim();if(!rid||!from||!msg)return;
+ const r=byId(rid);
+ try{const{error}=await SB.from("letters").insert({rooster_id:rid,owner:session.user.id,from_name:from,msg});if(error)throw error;
+  await refresh();$("lMsg").value="";wall();track("letter_sent");
+  $("sent").innerHTML=`<div class="sent">${esc(t("sentMsg",{f:from,c:F(r).keeper,t:r.rooster}))}</div>`}catch(err){alertBox(e.target)}
+});
+
+/* ---------- sign in ---------- */
+$("signinForm").addEventListener("submit",async e=>{
+ e.preventDefault();if(!SB)return;const email=$("sEmail").value.trim();
+ const{error}=await SB.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname+"#staff"}});
+ $("signinMsg").innerHTML=error?`<p class="sent" style="background:#fbd9d3;color:#8a2216">${esc(t("err"))}</p>`:`<p class="sent">${esc(t("linkSent"))}</p>`;
+ if(!error)track("signin_link");
+});
+
+function count(){$("countHomes").textContent=String(312+all().filter(r=>r.status==="approved").length)}
+
+/* ---------- start ---------- */
+renderStatic();count();show(false);
+if(SB){
+ SB.auth.onAuthStateChange(async(ev,s)=>{
+  const was=!!session;session=s;renderStatic();
+  if(!!session!==was||ev==="INITIAL_SESSION"){loaded=false;try{await refresh()}catch(err){loaded=true}count();show(false)}
+ });
+}
+
+}
+</script>
+</body>
+</html>
