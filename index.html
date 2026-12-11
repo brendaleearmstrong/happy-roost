@@ -203,6 +203,7 @@ html{scroll-padding-top:80px}
 <section class="cta"><img src="img/mark.svg" alt=""><div class="wrap"><div><h2 data-i="ctaH">Is there one rooster too many in your flock?</h2><p data-i="ctaP"></p></div><a class="btn" href="#parents" data-i="ctaBtn">How Happy Roost works for parents</a></div></section>
 </main>
 
+<div id="guestBar" hidden style="background:var(--hay2);border-bottom:1px solid var(--line);padding:10px 20px;text-align:center;font-weight:700;font-size:15px"></div>
 <main id="gate" hidden></main>
 
 <!-- FARMS -->
@@ -324,6 +325,7 @@ legend{font:800 22px "Plus Jakarta Sans",sans-serif;padding:0 10px}
     <p class="muted" data-i="signinP"></p>
     <form id="signinForm"><label for="sEmail" data-i="fEmail">Email</label><input id="sEmail" type="email" required autocomplete="email"><button class="btn" type="submit" data-i="sendLink">Send sign-in link</button></form>
     <div id="signinMsg" role="status" style="margin-top:14px"></div>
+    <div style="border-top:1px solid var(--line);margin-top:24px;padding-top:20px"><p class="muted" style="margin:0 0 12px" data-i="guestP"></p><button class="btn ghost" type="button" id="guestBtn" data-i="guestBtn">Try it as a guest</button></div>
   </div>
 </div></section>
 </main>
@@ -439,7 +441,7 @@ footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-
   <div class="fine" data-i="ft2"></div>
 </div></footer>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.js"></script>
+<script src="vendor/supabase.js"></script>
 <script src="config.js"></script>
 <script>
 {
@@ -491,7 +493,7 @@ sfNone:"No sign-ups yet. New sign-ups appear here.",lettersH:"Letters waiting fo
 markRev:"Mark as reviewing",accept:"Accept",decline:"Decline",undo:"Undo decision",del:"Delete",sure:"Tap again to delete",
 homePh:"Mark as adopted, e.g. Adopted by a family with 6 hens on a farm by a lake",save:"Save",newsPh:"News for the kids, e.g. He found the sunniest spot in the meadow.",post:"Post news",
 ft1:"Rooster rescue farms in Norway, Canada, the USA, Italy and Spain",qH:"What families say",q1:"I wrote to Pepper and the farmer wrote back! He found apples under a tree and shared them with his friends. I'm glad he's happy.",q1b:"Emma, age 7",q2:"We hatched four roosters and only had room for one. Happy Roost made it so much easier to explain, and the kids love getting news about them.",q2b:"A parent in Sunnfjord",qNote:"Sample quote. Replace it with real words from families who use Happy Roost.",
-tagline:"Family Rooster Rescues",heroCard:"Fjordly Farm · waiting for a family",stripH:"Meet the roosters",stripP:"Every rooster at Happy Roost has a name, a personality and a flock of friends. Some are waiting for a family, and some have already found one.",
+tagline:"Family Rooster Rescues",guestP:"Just looking? Try the whole site with our shared guest account. Everything you add can be seen by other guests, so use made-up names.",guestBtn:"Try it as a guest",guestBar:"You're using the shared guest account. Other guests can see what you add, so please use made-up names.",heroCard:"Fjordly Farm · waiting for a family",stripH:"Meet the roosters",stripP:"Every rooster at Happy Roost has a name, a personality and a flock of friends. Some are waiting for a family, and some have already found one.",
 exFromKid:"From Emma, age 7",exKid:"Dear Pepper, do you like your new farm? I miss you every morning when I feed the hens. Do you have friends? Love, Emma",
 exFromFarm:"Reply from Lucia at Fattoria del Sole",exFarm:"Dear Emma, I read your letter to Pepper at the evening feed and he gave a big proud crow! He has lots of friends here, and his best friend Bruno shares the apples with him. He's happy and healthy, and he knows you still care about him.",
 ctaH:"Is there one rooster too many in your flock?",ctaP:"Read how Happy Roost works, then sign up your rooster in a few minutes.",ctaBtn:"How it works for parents",ftExplore:"Explore",ftGrown:"For grown-ups",ftParents:"For parents",signinH:"Grown-ups sign in",signinP:"Enter your email and we'll send you a sign-in link. No password needed.",sendLink:"Send sign-in link",linkSent:"Check your email and click the link to sign in.",signin:"Grown-ups sign in",signout:"Sign out",
@@ -565,7 +567,7 @@ sfNone:"Ingen påmeldinger ennå. Nye påmeldinger dukker opp her.",lettersH:"Br
 markRev:"Sett til vurdering",accept:"Godkjenn",decline:"Avslå",undo:"Angre avgjørelse",del:"Slett",sure:"Trykk igjen for å slette",
 homePh:"Merk som adoptert, f.eks. Adoptert av en familie med 6 høner på en gård ved et vann",save:"Lagre",newsPh:"Nyhet til barna, f.eks. Han har funnet den solrikeste plassen på enga.",post:"Legg ut nyhet",
 ft1:"Redningsgårder for haner i Norge, Canada, USA, Italia og Spania",qH:"Dette sier familiene",q1:"Jeg skrev til Pepper, og bonden skrev tilbake! Han fant epler under et tre og delte dem med vennene sine. Jeg er glad for at han har det fint.",q1b:"Emma, 7 år",q2:"Vi klekket fire haner og hadde bare plass til én. Happy Roost gjorde det så mye lettere å forklare, og barna elsker å få nyheter om dem.",q2b:"En forelder i Sunnfjord",qNote:"Eksempelsitat. Bytt det ut med ekte ord fra familier som bruker Happy Roost.",
-tagline:"Haneredning for familier",heroCard:"Fjordly Farm · venter på en familie",stripH:"Møt hanene",stripP:"Hver hane på Happy Roost har et navn, en personlighet og en flokk med venner. Noen venter på en familie, og noen har allerede funnet en.",
+tagline:"Haneredning for familier",guestP:"Vil du bare se? Prøv hele siden med den delte gjestekontoen vår. Andre gjester kan se alt du legger inn, så bruk oppdiktede navn.",guestBtn:"Prøv som gjest",guestBar:"Du bruker den delte gjestekontoen. Andre gjester kan se det du legger inn, så bruk oppdiktede navn.",heroCard:"Fjordly Farm · venter på en familie",stripH:"Møt hanene",stripP:"Hver hane på Happy Roost har et navn, en personlighet og en flokk med venner. Noen venter på en familie, og noen har allerede funnet en.",
 exFromKid:"Fra Emma, 7 år",exKid:"Kjære Pepper, liker du deg på den nye gården? Jeg savner deg hver morgen når jeg gir hønene mat. Har du venner? Hilsen Emma",
 exFromFarm:"Svar fra Lucia på Fattoria del Sole",exFarm:"Kjære Emma, jeg leste brevet ditt for Pepper ved kveldsfôringen, og han galte stolt og høyt! Han har mange venner her, og bestevennen hans Bruno deler eplene med ham. Han er glad og frisk, og han vet at du fortsatt bryr deg om ham.",
 ctaH:"Er det én hane for mye i flokken din?",ctaP:"Les hvordan Happy Roost fungerer, og meld på hanen din på noen få minutter.",ctaBtn:"Slik fungerer det for foreldre",ftExplore:"Utforsk",ftGrown:"For voksne",ftParents:"For foreldre",signinH:"Logg inn for voksne",signinP:"Skriv inn e-posten din, så sender vi deg en innloggingslenke. Du trenger ikke passord.",sendLink:"Send innloggingslenke",linkSent:"Sjekk e-posten din og klikk på lenken for å logge inn.",signin:"Logg inn for voksne",signout:"Logg ut",
@@ -673,6 +675,7 @@ function renderStatic(){
  $("farmList").innerHTML=Object.keys(FARMS).map(k=>{const f=FK(k);return `<div class="farm"><img src="${f.img}" alt="${f.name}, ${f.place}" loading="lazy"><div><p class="where">${f.place}</p><h3 style="font-size:30px">${f.name}</h3><p>${f.blurb}</p><p class="muted">${t("keeper")}: <b>${f.keeper}</b></p></div></div>`}).join("");
  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===lang)));
  $("authLink").textContent=session?t("signout"):t("signin");
+ const gb=$("guestBar");if(gb){gb.hidden=!isGuest();gb.textContent=t("guestBar")}
  document.title=lang==="no"?"Happy Roost · Redningsgård for haner":"Happy Roost Rooster Rescue";
 }
 function hint(){const f=FK($("fCountry").value||"NO");$("farmHint").textContent=t("farmHint",{f:f.name,p:f.place})}
@@ -865,6 +868,12 @@ $("letterForm").addEventListener("submit",async e=>{
 });
 
 /* ---------- sign in ---------- */
+const GUEST={email:"guest@happy-roost.app",password:"HappyRoostGuest2026"};
+const isGuest=()=>!!(session&&session.user&&session.user.email===GUEST.email);
+$("guestBtn").addEventListener("click",async()=>{if(!SB)return;const b=$("guestBtn");b.disabled=true;
+ const{error}=await SB.auth.signInWithPassword(GUEST);b.disabled=false;
+ if(error){$("signinMsg").innerHTML=`<p class="sent" style="background:#fbd9d3;color:#8a2216">${esc(t("err"))}</p>`;return}
+ track("guest_signin");location.hash="#status"});
 $("signinForm").addEventListener("submit",async e=>{
  e.preventDefault();if(!SB)return;const email=$("sEmail").value.trim();
  const{error}=await SB.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname+"#staff"}});
